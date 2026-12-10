@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesQuincerobotsAdmin" source-language="en-US" target-language="de-DE" datatype="plaintext">
+    <body>
+      <trans-unit id="29357b93f8d1fd84465cd1e0a0afcb31">
+        <source>%added% bots added, %updated% updated. Your decisions were left untouched.</source>
+        <target>Bots hinzugefügt: %added%, aktualisiert: %updated%. Ihre Entscheidungen blieben unverändert.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="2f57691bfcb7cb6044a3396b5deac01e">
+        <source>%count% addresses are being kept out right now.</source>
+        <target>Derzeit ausgesperrte Adressen: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c2c1ef13d87fe8142aac8323d1f5bb61">
+        <source>%count% blocked bots are refused at the door.</source>
+        <target>Blockierte Bots, die am Eingang abgewiesen werden: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="ad0d861bd26a42853b2a61c742b41ef7">
+        <source>%count% bots are treated differently than you decided. Write robots.txt to line them up.</source>
+        <target>Bots, die anders behandelt werden, als Sie entschieden haben: %count%. Speichern Sie die robots.txt, um dies abzugleichen.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="735de7f26f1834bdf0d4c2f82702fcbc">
+        <source>%count% days of counter history removed.</source>
+        <target>Gelöschte Tage der Zählerhistorie: %count%.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="c31800847c89391f6fbe59633e67ef46">
+        <source>%count% decisions saved.</source>
+        <target>Gespeicherte Entscheidungen: %count%.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="28bf393828d0a4c4271dbbd5ba7bc70a">
+        <source>%count% entries are no longer on the source list. They keep working and keep your decision. The list simply stopped carrying them.</source>
+        <target>Einträge, die nicht mehr in der Quellliste stehen: %count%. Sie funktionieren weiter und behalten Ihre Entscheidung. Die Liste führt sie einfach nicht mehr.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="63def935b9f1962eec4951db826125f7">
+        <source>%count% entries in the registry.</source>
+        <target>Einträge im Register: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3916fb08d722ed368a02243db0c0f679">
+        <source>%count% rows are past the term.</source>
+        <target>Zeilen nach Ablauf der Frist: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d845d1a840f19282a2a001e918b7ba48">
+        <source>%hits% visits over %days% days, last %when%</source>
+        <target>Besuche: %hits% in %days% Tagen, zuletzt %when%</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="201944693d01e9e3ad7b007f3bf5962c">
+        <source>A blocked bot that respects robots.txt is not refused. The file already did the work, and refusing it would only add a way to get things wrong. Refusal applies to bots known to ignore the file, and only once reverse DNS confirms the bot is who it claims to be.</source>
+        <target>Ein blockierter Bot, der die robots.txt respektiert, wird nicht abgewiesen. Die Datei hat ihre Arbeit bereits getan, und eine Abweisung würde nur eine weitere Fehlerquelle schaffen. Die Abweisung gilt für Bots, von denen bekannt ist, dass sie die Datei ignorieren, und erst, wenn Reverse-DNS bestätigt, dass der Bot der ist, für den er sich ausgibt.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="8688f6c21947f10e0ada4f2028c4416e">
+        <source>A bot reads one User-agent group and ignores every other, including *. The group column says which one it lands in.</source>
+        <target>Ein Bot liest eine User-agent-Gruppe und ignoriert alle anderen, einschließlich *. Die Spalte „Gruppe“ zeigt, in welcher er landet.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6d599c28e1ea4358f73017cb8e839171">
+        <source>A ceiling on requests from one address, for traffic that does not introduce itself.</source>
+        <target>Eine Obergrenze für Anfragen von einer Adresse, für Datenverkehr, der sich nicht zu erkennen gibt.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a26e8ea78368039f87f1821cea91bbb2">
+        <source>A person browsing quickly does 20 to 40. A shared office address does more.</source>
+        <target>Ein Mensch, der schnell stöbert, schafft 20 bis 40. Eine gemeinsame Büroadresse mehr.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c8fb2ba64270cafd069a31a1c996b77b">
+        <source>A visit adds one to a counter. The module keeps no record of individual requests and stores no IP addresses. Last 30 days.</source>
+        <target>Ein Besuch erhöht einen Zähler um eins. Das Modul speichert weder einzelne Anfragen noch IP-Adressen. Letzte 30 Tage.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6f9aa6d5f94e5efb6d90513a3ac7f044">
+        <source>Add and allow</source>
+        <target>Hinzufügen und zulassen</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4bd1256edac16fb248a723a87da8ee47">
+        <source>Add and block</source>
+        <target>Hinzufügen und blockieren</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="45f0fb72a0defdfdb01de4b5a5a6876b">
+        <source>Allow</source>
+        <target>Zulassen</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4f542182f01f109555ba8d48d90421f3">
+        <source>Allow all</source>
+        <target>Alle zulassen</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d1623427925713be7b4349aad360bc10">
+        <source>Answer engines</source>
+        <target>Antwortmaschinen</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="0b6aaa05f45e611ba8e82ecc1680fb47">
+        <source>Asking the bots politely. Most of them listen.</source>
+        <target>Eine höfliche Bitte an die Bots. Die meisten halten sich daran.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="902dbcc4f2b6fc4c2e28782041e8e5e9">
+        <source>Automata we do not know</source>
+        <target>Automaten, die wir nicht kennen</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="e1e4c8c9ccd9fc39c391da4bcd093fb2">
+        <source>Block</source>
+        <target>Blockieren</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4944e895ae1532fea8c5b3b27eaf817f">
+        <source>Block all</source>
+        <target>Alle blockieren</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4d364f8455d07deef2d3656c7fb03e83">
+        <source>Blocked bots</source>
+        <target>Blockierte Bots</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1448e86d90e0feb307c2894c24e87767">
+        <source>Bot</source>
+        <target>Bot</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bb86c94b54576307b19c52d87c89c794">
+        <source>Bot list</source>
+        <target>Bot-Liste</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bd994a0c93f871e172c3e06edf443722">
+        <source>Bots we know</source>
+        <target>Bots, die wir kennen</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3adbdb3ac060038aa0e6e6c138ef9873">
+        <source>Category</source>
+        <target>Kategorie</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="34fefa1a74dc7832bb20944cffd10242">
+        <source>Check for new bots</source>
+        <target>Nach neuen Bots suchen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b166d041dfb3f201c7bf4ed18ae01b32">
+        <source>Check whether the shop is answering. Usually your own tools.</source>
+        <target>Prüfen, ob der Shop antwortet. Meist Ihre eigenen Tools.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="ee657b1be61d2bc1bcaf72348b2a8077">
+        <source>Clean up now</source>
+        <target>Jetzt aufräumen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d413494ff408fd02a2875dcca1a56421">
+        <source>Collect the content to train models. They take and send nothing back.</source>
+        <target>Sammeln Inhalte, um Modelle zu trainieren. Sie nehmen und schicken nichts zurück.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="c41952c0d22c995a409b82d06452fae5">
+        <source>Count visits</source>
+        <target>Besuche zählen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="84d006c7ab374135ab1039730ab870e3">
+        <source>Counting is switched off in the settings, so nothing new is being added here.</source>
+        <target>Das Zählen ist in den Einstellungen ausgeschaltet, daher kommt hier nichts Neues hinzu.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="0831ea9b175cba6ff7e469d390569ab0">
+        <source>Crawlers and AI agents read this shop. Decide which of them may, and the module writes it into robots.txt.</source>
+        <target>Crawler und KI-Agenten lesen diesen Shop. Entscheiden Sie, welche davon dürfen, und das Modul trägt es in die robots.txt ein.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c6740f2b5ea8c22c2d9150fdad279d1c">
+        <source>Days seen</source>
+        <target>Tage mit Besuchen</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5a2a5532124b0635b7746c017f2fe137">
+        <source>Decide which crawlers and AI agents may enter the shop, and see which of them actually come.</source>
+        <target>Entscheiden Sie, welche Crawler und KI-Agenten den Shop betreten dürfen, und sehen Sie, welche tatsächlich kommen.</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="5d30f54fc5f12894fd1afbf4d41c5969">
+        <source>Decision</source>
+        <target>Entscheidung</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="61438c8d2463d6dd334a1d4b8e7b03ff">
+        <source>Enforcement</source>
+        <target>Durchsetzung</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="9f08dcae86662a716f3f25f9497191f7">
+        <source>Entries from the registry that actually came by. "Days seen" is how many separate days it showed up on: a bot that took 500 pages in one afternoon reads differently from one that looks in every day.</source>
+        <target>Einträge aus dem Register, die tatsächlich vorbeigekommen sind. „Tage mit Besuchen“ ist die Anzahl der einzelnen Tage, an denen der Bot aufgetaucht ist: Ein Bot, der an einem Nachmittag 500 Seiten abgerufen hat, ist anders zu lesen als einer, der jeden Tag vorbeischaut.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="687985c4547a5eb97deaba95a6dcd28e">
+        <source>Every bot is treated the way you decided.</source>
+        <target>Jeder Bot wird so behandelt, wie Sie entschieden haben.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6a0950f0d93e7746c13d14103d2ab68b">
+        <source>Everything the list does not place elsewhere.</source>
+        <target>Alles, was die Liste nicht anderswo einordnet.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="1f8f021840eb826632bb9cf34c857cf2">
+        <source>Fetching only ever refreshes descriptions and our recommendation. Your decisions, and the entries you added yourself, are never touched.</source>
+        <target>Der Abruf aktualisiert nur Beschreibungen und unsere Empfehlung. Ihre Entscheidungen und die Einträge, die Sie selbst hinzugefügt haben, bleiben unangetastet.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="42337a9bed60e8abe78f2b1c42b3d35b">
+        <source>File state</source>
+        <target>Dateistatus</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b2bfcef5ea277024b90d93b869e75f62">
+        <source>Group it reads</source>
+        <target>Gruppe, die er liest</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1b9624ed50920e9896b2a8bb78649f7b">
+        <source>Has not run yet. It runs once a day, when someone opens the back office.</source>
+        <target>Noch nicht gelaufen. Läuft einmal täglich, wenn jemand das Backoffice öffnet.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="44fd6389cefab81d281b501ecdbcc7f0">
+        <source>Housekeeping</source>
+        <target>Aufräumen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6ab27457e171dfc7c2b946a50bcdf93c">
+        <source>Keep for (months)</source>
+        <target>Aufbewahren für (Monate)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="93744aa27faeac15ec654b6e78d09144">
+        <source>Kept out for (minutes)</source>
+        <target>Ausgesperrt für (Minuten)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2dd7a229b11a08ffc4d751444dcaa76a">
+        <source>Last checked %when%.</source>
+        <target>Zuletzt geprüft %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bb05b7f2f8b273e18914d0c1c772d872">
+        <source>Last run: %when%.</source>
+        <target>Letzter Durchlauf: %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="55d95901560108d4e26d394794dd5e14">
+        <source>Last seen</source>
+        <target>Zuletzt gesehen</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="fd125342ef30c0afbc53988e9385ebb0">
+        <source>Last written</source>
+        <target>Zuletzt geschrieben</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="269a56d37678eb78ab7cebb50ebf15cb">
+        <source>Limit the rate</source>
+        <target>Anfragerate begrenzen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="008f5a267b1f0b5242452042a2139d18">
+        <source>Map links between sites. Useful if you use these tools yourself.</source>
+        <target>Erfassen Links zwischen Websites. Nützlich, wenn Sie diese Tools selbst verwenden.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="a37a7a423e5ab13169b6f6e497bf0041">
+        <source>Model training</source>
+        <target>Modelltraining</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="423e555c5ec3885f2bb5d9d2d6627f63">
+        <source>Monitoring</source>
+        <target>Monitoring</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="b25aaa877b408e2c005794ae3e2c1682">
+        <source>Name it</source>
+        <target>Benennen</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6e05007bf1baee452ac69505b536e259">
+        <source>Never checked. The module works from its built-in list until then.</source>
+        <target>Nie geprüft. Bis dahin arbeitet das Modul mit seiner eingebauten Liste.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="e9c3f3652477449a8646ec598036dfa2">
+        <source>No visits recorded yet. Bots find a shop within days, not hours.</source>
+        <target>Noch keine Besuche erfasst. Bots finden einen Shop innerhalb von Tagen, nicht Stunden.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3ee6e4316a69d23b3cf95a741183bc02">
+        <source>Nothing changed.</source>
+        <target>Nichts hat sich geändert.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="bb49ce23c13fdb9c7028069d5fd2eaf4">
+        <source>Nothing here. Every automaton that came by is in the registry.</source>
+        <target>Hier ist nichts. Jeder Automat, der vorbeigekommen ist, steht im Register.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d12b75abc1eac09c3c1b112f89d4a513">
+        <source>Nothing is being refused right now: every bot you blocked respects robots.txt, so the file is enough.</source>
+        <target>Derzeit wird nichts abgewiesen: Jeder von Ihnen blockierte Bot respektiert die robots.txt, daher genügt die Datei.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="364aa93807a4a2a639250d74fd293ba4">
+        <source>Nothing is blocked, so the module writes no block at all.</source>
+        <target>Nichts ist blockiert, daher schreibt das Modul gar keinen Block.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="602a5f96ea34590ab6fdaa6001f7a36c">
+        <source>One row per bot per day, one added per visit. No addresses are stored.</source>
+        <target>Eine Zeile pro Bot und Tag, bei jedem Besuch um eins erhöht. Adressen werden nicht gespeichert.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5d74fc5ace2fd460749c0314a8c8c5ee">
+        <source>Only blocks. An allowed bot gets no group of its own on purpose. A group would cut it off from the rules the shop sets for everyone.</source>
+        <target>Nur Sperren. Ein zugelassener Bot erhält absichtlich keine eigene Gruppe. Eine Gruppe würde ihn von den Regeln abschneiden, die der Shop für alle festlegt.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="ea54b6b43fc33424442bf216dcfbeb4f">
+        <source>Only entries you added yourself can be removed. The rest are allowed instead.</source>
+        <target>Nur Einträge, die Sie selbst hinzugefügt haben, können entfernt werden. Die übrigen werden stattdessen zugelassen.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="6311ae17c1ee52b36e68aaf4ad066387">
+        <source>Other</source>
+        <target>Sonstige</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="ac70412e939d72a9234cdebb1af5867b">
+        <source>Path</source>
+        <target>Pfad</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="818673c151a25b280547e763807e0a28">
+        <source>PrestaShop rewrites this file whenever the shop address changes, and the module block does not survive that. Come back here if bots start showing up again.</source>
+        <target>PrestaShop schreibt diese Datei bei jeder Änderung der Shopadresse neu, und der Block des Moduls übersteht das nicht. Kommen Sie hierher zurück, wenn wieder Bots auftauchen.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3fd0181ddc77f8ae442646f3894da68d">
+        <source>Quince Robots</source>
+        <target>Quince Robots</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="d086983342e3c693a8c112ac7a1efc02">
+        <source>Quote the shop in answers and link back to it. Blocking them removes the shop from those answers.</source>
+        <target>Zitieren den Shop in Antworten und verlinken zurück. Wenn Sie sie blockieren, verschwindet der Shop aus diesen Antworten.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="cd726b963df4299638cb8d991772b31f">
+        <source>Recognise it by</source>
+        <target>Erkennen an</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2d71e664f3454b1bd7a1f3aac7db7f33">
+        <source>Refuse blocked bots</source>
+        <target>Blockierte Bots abweisen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f48b206184b7442983452ea4c3e88a3a">
+        <source>Refused</source>
+        <target>Abgewiesen</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="96df47430cc9d5605cdac0d8b0c65bdf">
+        <source>Refusing the request instead of asking. For bots that ignore the file.</source>
+        <target>Die Anfrage abweisen, statt zu bitten. Für Bots, die die Datei ignorieren.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1063e38cb53d94d386f21227fcd84717">
+        <source>Remove</source>
+        <target>Entfernen</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="875c50d5de3d7f59798b979eb46b53b9">
+        <source>Request rate</source>
+        <target>Anfragerate</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5fc7a81a0b466ea6ffc7810b1465f71d">
+        <source>Requests per minute</source>
+        <target>Anfragen pro Minute</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="809b4f1b9e5d9e5c5774c525862a60d1">
+        <source>Robots &amp; AI</source>
+        <target>Robots &amp; KI</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="71febf8b65f9145a1fbe08ab72364839">
+        <source>SEO settings</source>
+        <target>SEO-Einstellungen</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5251e8053db54a3fdb5c38bb620dfefa">
+        <source>SEO tools</source>
+        <target>SEO-Tools</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Speichern</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="500388989fa4527692828bce66c4ce97">
+        <source>Save decisions</source>
+        <target>Entscheidungen speichern</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c11f8c1ad1eb515cd4fbbd3a1ec200e3">
+        <source>Search engines</source>
+        <target>Suchmaschinen</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
+        <source>Settings saved.</source>
+        <target>Einstellungen gespeichert.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="81759e2d6fc1fe9af6e147d4c5f9f4d6">
+        <source>Steered by the shop SEO settings, not here. Listed so you know they are accounted for.</source>
+        <target>Werden über die SEO-Einstellungen des Shops gesteuert, nicht hier. Aufgeführt, damit Sie wissen, dass sie berücksichtigt sind.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="a4bd22694f02609ae78505e60180e7d0">
+        <source>That category could not be saved.</source>
+        <target>Diese Kategorie konnte nicht gespeichert werden.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="eb15f519bf9a22866a6ea1d1b2e6d7f5">
+        <source>That decision could not be saved.</source>
+        <target>Diese Entscheidung konnte nicht gespeichert werden.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="d1858cf55535ca5be40a3b1648d22439">
+        <source>That entry could not be added. The token needs 3 to 128 characters: letters, digits, spaces and . _ - /</source>
+        <target>Dieser Eintrag konnte nicht hinzugefügt werden. Der Kennungsteil muss 3 bis 128 Zeichen haben: Buchstaben, Ziffern, Leerzeichen sowie . _ - /</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="de24fd21b3a4ed7589503384852cb335">
+        <source>The Quince index has not been published yet. The module works from its built-in list until then.</source>
+        <target>Der Quince-Index wurde noch nicht veröffentlicht. Bis dahin arbeitet das Modul mit seiner eingebauten Liste.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="4d3235f50298837a2e55316cd1c12124">
+        <source>The counter carries no IP addresses, so no law sets this term. Older rows simply stop answering any question.</source>
+        <target>Der Zähler enthält keine IP-Adressen, daher schreibt kein Gesetz diese Frist vor. Ältere Zeilen beantworten einfach keine Frage mehr.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2326e77fbe0e39214b9fac54a45b91c3">
+        <source>The decision is saved, but robots.txt still holds the previous rules. Write the file to apply it.</source>
+        <target>Die Entscheidung ist gespeichert, aber die robots.txt enthält noch die vorherigen Regeln. Schreiben Sie die Datei, damit sie gilt.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="1e02c4ddf4dd89fa5b48538eb348fafe">
+        <source>The file as served</source>
+        <target>Die Datei, wie der Server sie ausliefert</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="88dbbcacef116da4965ad1ee92b7d8bd">
+        <source>The file could not be read</source>
+        <target>Die Datei konnte nicht gelesen werden</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="dc9deb167ddc8ddec48889f2849480aa">
+        <source>The file does not carry the rules at all.</source>
+        <target>Die Datei enthält die Regeln überhaupt nicht.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="aa5f6ef1cb74c3d5cedf6efea632bce2">
+        <source>The file holds an older version of the rules.</source>
+        <target>Die Datei enthält eine ältere Version der Regeln.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="44c570c7fddd12f7faa02639e34b9fc7">
+        <source>The file is fetched over HTTP, the way a bot would read it. Not from disk. A server rule or a redirect can stand between the two.</source>
+        <target>Die Datei wird über HTTP abgerufen, so wie ein Bot sie lesen würde. Nicht von der Festplatte. Eine Serverregel oder eine Weiterleitung kann dazwischenstehen.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a4a189b7261bda8bdc088424c2725920">
+        <source>The file lets it in</source>
+        <target>Die Datei lässt ihn zu</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4f0e969bbd0ee75da3baf8fd6c80c5bc">
+        <source>The file matches the decisions you made.</source>
+        <target>Die Datei entspricht Ihren Entscheidungen.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6c37a10934bd2de8ba395f99921b15a2">
+        <source>The list could not be fetched: %reason%</source>
+        <target>Die Liste konnte nicht abgerufen werden: %reason%</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="6c94f7fa72883946d6d32b60ff9d740a">
+        <source>The registry is empty. Reinstall the module to seed it.</source>
+        <target>Das Register ist leer. Installieren Sie das Modul neu, um es zu befüllen.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="ce4c0b6b7eb794ac0fe759646a6b3b54">
+        <source>The rules live in robots.txt. PrestaShop owns that file, so the module writes only its own block into it.</source>
+        <target>Die Regeln stehen in der robots.txt. Diese Datei gehört PrestaShop, daher schreibt das Modul nur seinen eigenen Block hinein.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="26d91d0524fdc1dee950a6ade261b5df">
+        <source>There is no robots.txt in the shop root yet.</source>
+        <target>Im Stammverzeichnis des Shops gibt es noch keine robots.txt.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="0a58b6e2123fdaa68e30205a09d23de4">
+        <source>These settings apply to the whole installation. robots.txt sits in the shop root and there is one of it, so a per-shop choice here would promise something the file cannot deliver.</source>
+        <target>Diese Einstellungen gelten für die gesamte Installation. Die robots.txt liegt im Stammverzeichnis des Shops und existiert nur einmal, daher würde eine Auswahl pro Shop hier etwas versprechen, was die Datei nicht leisten kann.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="83bfc00fb5f947eb8026b04c6530de15">
+        <source>This fragment becomes the entry's fingerprint. From the moment you save it, any request whose header carries it counts as this bot. Leave the name without the version number, or the entry stops working when the vendor changes it.</source>
+        <target>Dieses Fragment wird zum Erkennungsmerkmal des Eintrags. Ab dem Speichern zählt jede Anfrage, deren Header es enthält, als dieser Bot. Geben Sie nur den Namen ohne Versionsnummer an, sonst funktioniert der Eintrag nicht mehr, wenn der Anbieter sie ändert.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5f700dd494bd7763c7e6391327ff137a">
+        <source>This one counts everybody, customers included. The traffic it guards against does not identify itself. A threshold set too low turns real customers away, and you hear about it from them, not from here. Leave it off unless you have a reason.</source>
+        <target>Diese Grenze zählt alle, auch Kunden. Der Datenverkehr, vor dem sie schützt, gibt sich nicht zu erkennen. Ein zu niedrig gesetzter Schwellenwert weist echte Kunden ab, und Sie erfahren davon von ihnen, nicht von hier. Lassen Sie sie ausgeschaltet, wenn Sie keinen Grund haben.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2f3651c032fa2771c5fd433f916ed7d8">
+        <source>Traffic that announces itself as a machine but matches no entry. Add the ones you recognise.</source>
+        <target>Datenverkehr, der sich als Maschine ausgibt, aber zu keinem Eintrag passt. Fügen Sie diejenigen hinzu, die Sie erkennen.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c3395bcfc661c37fcebdb286f6e0326e">
+        <source>Uninstall the module? Its rules stay in robots.txt until PrestaShop generates the file again (Shop Parameters &gt; Traffic &amp; SEO). After that every bot is allowed again.</source>
+        <target>Modul deinstallieren? Seine Regeln bleiben in der robots.txt, bis PrestaShop die Datei neu erzeugt (Shop-Parameter &gt; Traffic &amp; SEO). Danach wird jeder Bot wieder zugelassen.</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="b4f9c9c0c8ac8a99e931ef9eef8872f8">
+        <source>Until the file answers, no rule in it reaches any bot. Whatever the decisions screen says.</source>
+        <target>Solange die Datei nicht antwortet, erreicht keine ihrer Regeln irgendeinen Bot, egal was der Entscheidungsbildschirm sagt.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="21d4be09479a2aac7d953f01386f49bb">
+        <source>Visit counter</source>
+        <target>Besuchszähler</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d7e637a6e9ff116de2fa89551240a94d">
+        <source>Visits</source>
+        <target>Besuche</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a7768ba460bf1c0b9fc5b5f6917b84a5">
+        <source>What each bot sees</source>
+        <target>Was jeder Bot sieht</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="352f77ada89217d584f62d93bd062f49">
+        <source>What the module writes</source>
+        <target>Was das Modul schreibt</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="0c54f80910fb344fb8ec43be4ce6bcea">
+        <source>When this is off, the module stops adding its block the next time the file is generated, and every bot is allowed again. The decisions you made stay saved.</source>
+        <target>Ist dies ausgeschaltet, hört das Modul beim nächsten Erzeugen der Datei auf, seinen Block hinzuzufügen, und jeder Bot wird wieder zugelassen. Ihre Entscheidungen bleiben gespeichert.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="9870938b285b8adde5622ad7c38b6126">
+        <source>Where the entries come from. We do not maintain the list ourselves.</source>
+        <target>Woher die Einträge stammen. Wir pflegen die Liste nicht selbst.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b9fb1a7e01f4952e35d2a8cb5fa5db35">
+        <source>Whether the file on disk matches the decisions you made.</source>
+        <target>Ob die Datei auf der Festplatte Ihren Entscheidungen entspricht.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f26fd06e97d23284f70f61f21401829d">
+        <source>Without this the counter resets every minute and an address refused at second 59 is back at second 61.</source>
+        <target>Ohne dies wird der Zähler jede Minute zurückgesetzt, und eine in Sekunde 59 abgewiesene Adresse ist in Sekunde 61 wieder da.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a1915263415d561ab5f8c7a7fcaa60af">
+        <source>Writable</source>
+        <target>Beschreibbar</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="18dc5dbd3ef7dc94ced40899ebaefd89">
+        <source>Write it now</source>
+        <target>Jetzt schreiben</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4abd5c867a651bc3538e042be65436d8">
+        <source>Write robots.txt</source>
+        <target>robots.txt schreiben</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="8d9f5fd9ba8cd17c186bd7f0e4e09b8b">
+        <source>Write the block</source>
+        <target>Block schreiben</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="eba33c18efdd132ddd4895441412075b">
+        <source>You decided</source>
+        <target>Ihre Entscheidung</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b2aa57670705c55d4d77f6b4cfaea252">
+        <source>added by you</source>
+        <target>von Ihnen hinzugefügt</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="22ee71e9dcc9ca12fc313c6e1ce3f806">
+        <source>allowed</source>
+        <target>zugelassen</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b49a09fc4b63670ee9a64c46ce2a9f25">
+        <source>back to %what%</source>
+        <target>zurück zu %what%</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="61326117ed4a9ddf3f754e71e119e5b3">
+        <source>blocked</source>
+        <target>blockiert</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="057519d7450a841a0d11c5341dfab78e">
+        <source>ignores robots.txt</source>
+        <target>ignoriert robots.txt</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="8759c654b1660cf615ff74c3f15f5ded">
+        <source>managed by SEO settings</source>
+        <target>über SEO-Einstellungen gesteuert</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="7fa3b767c460b54a2be4d49030b349c7">
+        <source>no</source>
+        <target>nein</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="e921ba084091eff2e94b29841ac9bd35">
+        <source>no group. Nothing forbidden</source>
+        <target>keine Gruppe. Nichts verboten</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c2a43ad51c7f9eba3682d55fc0bf9a36">
+        <source>off the source list since %when%</source>
+        <target>nicht mehr in der Quellliste seit %when%</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="aa2646a667ee1cd83235786dccef4a26">
+        <source>robots.txt</source>
+        <target>robots.txt</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="fd1125a64b04ac9ae095c8a01d77127e">
+        <source>robots.txt could not be written. Check the file permissions in the shop root.</source>
+        <target>robots.txt konnte nicht geschrieben werden. Prüfen Sie die Dateiberechtigungen im Stammverzeichnis des Shops.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="837d568b560a83ca5c4fd01afeda53bb">
+        <source>robots.txt does not carry the rules yet.</source>
+        <target>robots.txt enthält die Regeln noch nicht.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3496d1f8e2fcbeb1cc4dcbf72f96d8d0">
+        <source>robots.txt still holds the previous rules.</source>
+        <target>robots.txt enthält noch die vorherigen Regeln.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b57e6ad658b9dd4002a885e29d3588d6">
+        <source>robots.txt was written.</source>
+        <target>robots.txt wurde geschrieben.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="5801a53f48789a4010a0208fafce0c9f">
+        <source>vendor docs</source>
+        <target>Herstellerdokumentation</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a6105c0a611b41b08f1209506350279e">
+        <source>yes</source>
+        <target>ja</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="7412cdb2fc7a2cf96dcd58e56648d738">
+        <source>your choice</source>
+        <target>Ihre Wahl</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="853e0b6934a0808c20231177c795df2d">
+        <source>Invalid security token, please try again.</source>
+        <target>Ungültiges Sicherheitstoken, bitte versuchen Sie es erneut.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

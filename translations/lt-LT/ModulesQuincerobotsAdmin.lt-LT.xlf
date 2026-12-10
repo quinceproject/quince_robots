@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesQuincerobotsAdmin" source-language="en-US" target-language="lt-LT" datatype="plaintext">
+    <body>
+      <trans-unit id="29357b93f8d1fd84465cd1e0a0afcb31">
+        <source>%added% bots added, %updated% updated. Your decisions were left untouched.</source>
+        <target>Pridėta botų: %added%, atnaujinta: %updated%. Jūsų sprendimai liko nepakeisti.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="2f57691bfcb7cb6044a3396b5deac01e">
+        <source>%count% addresses are being kept out right now.</source>
+        <target>Šiuo metu laikinai neįleidžiamų adresų: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c2c1ef13d87fe8142aac8323d1f5bb61">
+        <source>%count% blocked bots are refused at the door.</source>
+        <target>Užblokuotų botų, atmetamų prie įėjimo: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="ad0d861bd26a42853b2a61c742b41ef7">
+        <source>%count% bots are treated differently than you decided. Write robots.txt to line them up.</source>
+        <target>Botų, su kuriais elgiamasi kitaip, nei nusprendėte: %count%. Įrašykite robots.txt, kad tai suderintumėte.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="735de7f26f1834bdf0d4c2f82702fcbc">
+        <source>%count% days of counter history removed.</source>
+        <target>Pašalinta skaitiklio istorijos dienų: %count%.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="c31800847c89391f6fbe59633e67ef46">
+        <source>%count% decisions saved.</source>
+        <target>Išsaugota sprendimų: %count%.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="28bf393828d0a4c4271dbbd5ba7bc70a">
+        <source>%count% entries are no longer on the source list. They keep working and keep your decision. The list simply stopped carrying them.</source>
+        <target>Įrašų, kurių nebėra šaltinio sąraše: %count%. Jie veikia toliau ir išlaiko Jūsų sprendimą. Sąrašas tiesiog jų nebeturi.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="63def935b9f1962eec4951db826125f7">
+        <source>%count% entries in the registry.</source>
+        <target>Įrašų registre: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3916fb08d722ed368a02243db0c0f679">
+        <source>%count% rows are past the term.</source>
+        <target>Eilučių, kurių terminas pasibaigęs: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d845d1a840f19282a2a001e918b7ba48">
+        <source>%hits% visits over %days% days, last %when%</source>
+        <target>Apsilankymų: %hits%, dienų: %days%, paskutinis %when%</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="201944693d01e9e3ad7b007f3bf5962c">
+        <source>A blocked bot that respects robots.txt is not refused. The file already did the work, and refusing it would only add a way to get things wrong. Refusal applies to bots known to ignore the file, and only once reverse DNS confirms the bot is who it claims to be.</source>
+        <target>Užblokuotas botas, kuris paiso robots.txt, neatmetamas. Failas jau atliko savo darbą, o atmetimas tik pridėtų galimybę suklysti. Atmetimas taikomas botams, apie kuriuos žinoma, kad failą ignoruoja, ir tik tada, kai atvirkštinis DNS patvirtina, kad botas yra tas, kuo prisistato.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="8688f6c21947f10e0ada4f2028c4416e">
+        <source>A bot reads one User-agent group and ignores every other, including *. The group column says which one it lands in.</source>
+        <target>Botas skaito vieną User-agent grupę ir ignoruoja visas kitas, įskaitant *. Grupės stulpelis rodo, į kurią jis patenka.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6d599c28e1ea4358f73017cb8e839171">
+        <source>A ceiling on requests from one address, for traffic that does not introduce itself.</source>
+        <target>Užklausų iš vieno adreso viršutinė riba, skirta srautui, kuris neprisistato.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a26e8ea78368039f87f1821cea91bbb2">
+        <source>A person browsing quickly does 20 to 40. A shared office address does more.</source>
+        <target>Greitai naršantis žmogus atlieka nuo 20 iki 40. Bendras biuro adresas atlieka daugiau.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c8fb2ba64270cafd069a31a1c996b77b">
+        <source>A visit adds one to a counter. The module keeps no record of individual requests and stores no IP addresses. Last 30 days.</source>
+        <target>Apsilankymas prideda vienetą prie skaitiklio. Modulis neįrašo atskirų užklausų ir nesaugo IP adresų. Paskutinės 30 dienų.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6f9aa6d5f94e5efb6d90513a3ac7f044">
+        <source>Add and allow</source>
+        <target>Pridėti ir įleisti</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4bd1256edac16fb248a723a87da8ee47">
+        <source>Add and block</source>
+        <target>Pridėti ir užblokuoti</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="45f0fb72a0defdfdb01de4b5a5a6876b">
+        <source>Allow</source>
+        <target>Įleisti</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4f542182f01f109555ba8d48d90421f3">
+        <source>Allow all</source>
+        <target>Įleisti visus</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d1623427925713be7b4349aad360bc10">
+        <source>Answer engines</source>
+        <target>Atsakymų varikliai</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="0b6aaa05f45e611ba8e82ecc1680fb47">
+        <source>Asking the bots politely. Most of them listen.</source>
+        <target>Mandagus prašymas botams. Dauguma jo klauso.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="902dbcc4f2b6fc4c2e28782041e8e5e9">
+        <source>Automata we do not know</source>
+        <target>Automatai, kurių nepažįstame</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="e1e4c8c9ccd9fc39c391da4bcd093fb2">
+        <source>Block</source>
+        <target>Užblokuoti</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4944e895ae1532fea8c5b3b27eaf817f">
+        <source>Block all</source>
+        <target>Užblokuoti visus</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4d364f8455d07deef2d3656c7fb03e83">
+        <source>Blocked bots</source>
+        <target>Užblokuoti botai</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1448e86d90e0feb307c2894c24e87767">
+        <source>Bot</source>
+        <target>Bot</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bb86c94b54576307b19c52d87c89c794">
+        <source>Bot list</source>
+        <target>Botų sąrašas</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bd994a0c93f871e172c3e06edf443722">
+        <source>Bots we know</source>
+        <target>Botai, kuriuos pažįstame</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3adbdb3ac060038aa0e6e6c138ef9873">
+        <source>Category</source>
+        <target>Kategorija</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="34fefa1a74dc7832bb20944cffd10242">
+        <source>Check for new bots</source>
+        <target>Ieškoti naujų botų</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b166d041dfb3f201c7bf4ed18ae01b32">
+        <source>Check whether the shop is answering. Usually your own tools.</source>
+        <target>Tikrina, ar parduotuvė atsako. Dažniausiai tai Jūsų pačių įrankiai.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="ee657b1be61d2bc1bcaf72348b2a8077">
+        <source>Clean up now</source>
+        <target>Išvalyti dabar</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d413494ff408fd02a2875dcca1a56421">
+        <source>Collect the content to train models. They take and send nothing back.</source>
+        <target>Renka turinį modeliams mokyti. Ima ir nieko neduoda atgal.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="c41952c0d22c995a409b82d06452fae5">
+        <source>Count visits</source>
+        <target>Skaičiuoti apsilankymus</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="84d006c7ab374135ab1039730ab870e3">
+        <source>Counting is switched off in the settings, so nothing new is being added here.</source>
+        <target>Skaičiavimas nustatymuose išjungtas, todėl čia nieko naujo neprisideda.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="0831ea9b175cba6ff7e469d390569ab0">
+        <source>Crawlers and AI agents read this shop. Decide which of them may, and the module writes it into robots.txt.</source>
+        <target>Šią parduotuvę skaito paieškos robotai ir AI agentai. Nuspręskite, kuriems leidžiama, o modulis tai įrašys į robots.txt.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c6740f2b5ea8c22c2d9150fdad279d1c">
+        <source>Days seen</source>
+        <target>Dienos su apsilankymais</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5a2a5532124b0635b7746c017f2fe137">
+        <source>Decide which crawlers and AI agents may enter the shop, and see which of them actually come.</source>
+        <target>Nuspręskite, kurie paieškos robotai ir AI agentai gali patekti į parduotuvę, ir pažiūrėkite, kurie iš tikrųjų ateina.</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="5d30f54fc5f12894fd1afbf4d41c5969">
+        <source>Decision</source>
+        <target>Sprendimas</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="61438c8d2463d6dd334a1d4b8e7b03ff">
+        <source>Enforcement</source>
+        <target>Vykdymas</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="9f08dcae86662a716f3f25f9497191f7">
+        <source>Entries from the registry that actually came by. "Days seen" is how many separate days it showed up on: a bot that took 500 pages in one afternoon reads differently from one that looks in every day.</source>
+        <target>Registro įrašai, kurie iš tikrųjų apsilankė. „Dienos su apsilankymais“ yra atskirų dienų, kuriomis botas pasirodė, skaičius: botas, per vieną popietę paėmęs 500 puslapių, reiškia ką kita nei tas, kuris užsuka kasdien.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="687985c4547a5eb97deaba95a6dcd28e">
+        <source>Every bot is treated the way you decided.</source>
+        <target>Su kiekvienu botu elgiamasi taip, kaip nusprendėte.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6a0950f0d93e7746c13d14103d2ab68b">
+        <source>Everything the list does not place elsewhere.</source>
+        <target>Viskas, ko sąrašas nepriskiria kitur.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="1f8f021840eb826632bb9cf34c857cf2">
+        <source>Fetching only ever refreshes descriptions and our recommendation. Your decisions, and the entries you added yourself, are never touched.</source>
+        <target>Atsisiuntimas atnaujina tik aprašymus ir mūsų rekomendaciją. Jūsų sprendimai ir Jūsų pačių pridėti įrašai niekada neliečiami.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="42337a9bed60e8abe78f2b1c42b3d35b">
+        <source>File state</source>
+        <target>Failo būsena</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b2bfcef5ea277024b90d93b869e75f62">
+        <source>Group it reads</source>
+        <target>Grupė, kurią skaito</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1b9624ed50920e9896b2a8bb78649f7b">
+        <source>Has not run yet. It runs once a day, when someone opens the back office.</source>
+        <target>Dar nevykdyta. Vykdoma kartą per dieną, kai kas nors atidaro administravimo skydelį.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="44fd6389cefab81d281b501ecdbcc7f0">
+        <source>Housekeeping</source>
+        <target>Tvarkymas</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6ab27457e171dfc7c2b946a50bcdf93c">
+        <source>Keep for (months)</source>
+        <target>Saugoti (mėnesiais)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="93744aa27faeac15ec654b6e78d09144">
+        <source>Kept out for (minutes)</source>
+        <target>Neįleisti (minutėmis)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2dd7a229b11a08ffc4d751444dcaa76a">
+        <source>Last checked %when%.</source>
+        <target>Paskutinį kartą tikrinta %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bb05b7f2f8b273e18914d0c1c772d872">
+        <source>Last run: %when%.</source>
+        <target>Paskutinis vykdymas: %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="55d95901560108d4e26d394794dd5e14">
+        <source>Last seen</source>
+        <target>Paskutinį kartą matytas</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="fd125342ef30c0afbc53988e9385ebb0">
+        <source>Last written</source>
+        <target>Paskutinį kartą įrašyta</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="269a56d37678eb78ab7cebb50ebf15cb">
+        <source>Limit the rate</source>
+        <target>Riboti dažnį</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="008f5a267b1f0b5242452042a2139d18">
+        <source>Map links between sites. Useful if you use these tools yourself.</source>
+        <target>Žymi nuorodas tarp svetainių. Naudinga, jei šiais įrankiais naudojatės patys.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="a37a7a423e5ab13169b6f6e497bf0041">
+        <source>Model training</source>
+        <target>Modelių mokymas</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="423e555c5ec3885f2bb5d9d2d6627f63">
+        <source>Monitoring</source>
+        <target>Monitoring</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="b25aaa877b408e2c005794ae3e2c1682">
+        <source>Name it</source>
+        <target>Pavadinkite</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6e05007bf1baee452ac69505b536e259">
+        <source>Never checked. The module works from its built-in list until then.</source>
+        <target>Niekada netikrinta. Iki tol modulis veikia pagal įtaisytąjį sąrašą.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="e9c3f3652477449a8646ec598036dfa2">
+        <source>No visits recorded yet. Bots find a shop within days, not hours.</source>
+        <target>Apsilankymų dar neįrašyta. Botai parduotuvę randa per kelias dienas, ne valandas.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3ee6e4316a69d23b3cf95a741183bc02">
+        <source>Nothing changed.</source>
+        <target>Niekas nepasikeitė.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="bb49ce23c13fdb9c7028069d5fd2eaf4">
+        <source>Nothing here. Every automaton that came by is in the registry.</source>
+        <target>Čia tuščia. Kiekvienas apsilankęs automatas yra registre.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d12b75abc1eac09c3c1b112f89d4a513">
+        <source>Nothing is being refused right now: every bot you blocked respects robots.txt, so the file is enough.</source>
+        <target>Šiuo metu niekas neatmetama: kiekvienas Jūsų užblokuotas botas paiso robots.txt, todėl failo pakanka.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="364aa93807a4a2a639250d74fd293ba4">
+        <source>Nothing is blocked, so the module writes no block at all.</source>
+        <target>Niekas neužblokuota, todėl modulis neįrašo jokio bloko.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="602a5f96ea34590ab6fdaa6001f7a36c">
+        <source>One row per bot per day, one added per visit. No addresses are stored.</source>
+        <target>Viena eilutė vienam botui per dieną, prie kiekvieno apsilankymo pridedamas vienetas. Adresai nesaugomi.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5d74fc5ace2fd460749c0314a8c8c5ee">
+        <source>Only blocks. An allowed bot gets no group of its own on purpose. A group would cut it off from the rules the shop sets for everyone.</source>
+        <target>Tik draudimai. Įleistas botas tyčia negauna savo grupės. Grupė jį atskirtų nuo taisyklių, kurias parduotuvė nustato visiems.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="ea54b6b43fc33424442bf216dcfbeb4f">
+        <source>Only entries you added yourself can be removed. The rest are allowed instead.</source>
+        <target>Pašalinti galima tik Jūsų pačių pridėtus įrašus. Kiti ne šalinami, o įleidžiami.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="6311ae17c1ee52b36e68aaf4ad066387">
+        <source>Other</source>
+        <target>Kita</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="ac70412e939d72a9234cdebb1af5867b">
+        <source>Path</source>
+        <target>Kelias</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="818673c151a25b280547e763807e0a28">
+        <source>PrestaShop rewrites this file whenever the shop address changes, and the module block does not survive that. Come back here if bots start showing up again.</source>
+        <target>PrestaShop perrašo šį failą kaskart, kai pasikeičia parduotuvės adresas, ir modulio blokas to neišgyvena. Grįžkite čia, jei botai vėl pradės lankytis.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3fd0181ddc77f8ae442646f3894da68d">
+        <source>Quince Robots</source>
+        <target>Quince Robots</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="d086983342e3c693a8c112ac7a1efc02">
+        <source>Quote the shop in answers and link back to it. Blocking them removes the shop from those answers.</source>
+        <target>Cituoja parduotuvę atsakymuose ir nurodo nuorodą į ją. Juos užblokavus, parduotuvė dingsta iš tų atsakymų.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="cd726b963df4299638cb8d991772b31f">
+        <source>Recognise it by</source>
+        <target>Atpažinti pagal</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2d71e664f3454b1bd7a1f3aac7db7f33">
+        <source>Refuse blocked bots</source>
+        <target>Atmesti užblokuotus botus</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f48b206184b7442983452ea4c3e88a3a">
+        <source>Refused</source>
+        <target>Atmesta</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="96df47430cc9d5605cdac0d8b0c65bdf">
+        <source>Refusing the request instead of asking. For bots that ignore the file.</source>
+        <target>Užklausos atmetimas vietoj prašymo. Botams, kurie ignoruoja failą.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1063e38cb53d94d386f21227fcd84717">
+        <source>Remove</source>
+        <target>Pašalinti</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="875c50d5de3d7f59798b979eb46b53b9">
+        <source>Request rate</source>
+        <target>Užklausų dažnis</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5fc7a81a0b466ea6ffc7810b1465f71d">
+        <source>Requests per minute</source>
+        <target>Užklausų per minutę</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="809b4f1b9e5d9e5c5774c525862a60d1">
+        <source>Robots &amp; AI</source>
+        <target>Robotai ir AI</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="71febf8b65f9145a1fbe08ab72364839">
+        <source>SEO settings</source>
+        <target>SEO nustatymai</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5251e8053db54a3fdb5c38bb620dfefa">
+        <source>SEO tools</source>
+        <target>SEO įrankiai</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Išsaugoti</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="500388989fa4527692828bce66c4ce97">
+        <source>Save decisions</source>
+        <target>Išsaugoti sprendimus</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c11f8c1ad1eb515cd4fbbd3a1ec200e3">
+        <source>Search engines</source>
+        <target>Paieškos sistemos</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
+        <source>Settings saved.</source>
+        <target>Nustatymai išsaugoti.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="81759e2d6fc1fe9af6e147d4c5f9f4d6">
+        <source>Steered by the shop SEO settings, not here. Listed so you know they are accounted for.</source>
+        <target>Juos valdo parduotuvės SEO nustatymai, ne šis ekranas. Išvardyti, kad žinotumėte, jog jie įtraukti.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="a4bd22694f02609ae78505e60180e7d0">
+        <source>That category could not be saved.</source>
+        <target>Nepavyko išsaugoti šios kategorijos.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="eb15f519bf9a22866a6ea1d1b2e6d7f5">
+        <source>That decision could not be saved.</source>
+        <target>Nepavyko išsaugoti šio sprendimo.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="d1858cf55535ca5be40a3b1648d22439">
+        <source>That entry could not be added. The token needs 3 to 128 characters: letters, digits, spaces and . _ - /</source>
+        <target>Nepavyko pridėti šio įrašo. Fragmentas turi būti nuo 3 iki 128 simbolių: raidės, skaitmenys, tarpai ir . _ - /</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="de24fd21b3a4ed7589503384852cb335">
+        <source>The Quince index has not been published yet. The module works from its built-in list until then.</source>
+        <target>Quince sąrašas dar nepaskelbtas. Iki tol modulis veikia pagal įtaisytąjį sąrašą.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="4d3235f50298837a2e55316cd1c12124">
+        <source>The counter carries no IP addresses, so no law sets this term. Older rows simply stop answering any question.</source>
+        <target>Skaitiklyje nėra IP adresų, todėl joks įstatymas šio termino nenustato. Senesnės eilutės tiesiog nebeatsako į jokį klausimą.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2326e77fbe0e39214b9fac54a45b91c3">
+        <source>The decision is saved, but robots.txt still holds the previous rules. Write the file to apply it.</source>
+        <target>Sprendimas išsaugotas, bet robots.txt vis dar turi ankstesnes taisykles. Įrašykite failą, kad jis įsigaliotų.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="1e02c4ddf4dd89fa5b48538eb348fafe">
+        <source>The file as served</source>
+        <target>Failas, kokį pateikia serveris</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="88dbbcacef116da4965ad1ee92b7d8bd">
+        <source>The file could not be read</source>
+        <target>Nepavyko nuskaityti failo</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="dc9deb167ddc8ddec48889f2849480aa">
+        <source>The file does not carry the rules at all.</source>
+        <target>Faile visai nėra taisyklių.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="aa5f6ef1cb74c3d5cedf6efea632bce2">
+        <source>The file holds an older version of the rules.</source>
+        <target>Faile yra senesnė taisyklių versija.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="44c570c7fddd12f7faa02639e34b9fc7">
+        <source>The file is fetched over HTTP, the way a bot would read it. Not from disk. A server rule or a redirect can stand between the two.</source>
+        <target>Failas gaunamas per HTTP, taip, kaip jį skaitytų botas, ne iš disko. Tarp jų gali atsidurti serverio taisyklė arba peradresavimas.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a4a189b7261bda8bdc088424c2725920">
+        <source>The file lets it in</source>
+        <target>Failas jį įleidžia</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4f0e969bbd0ee75da3baf8fd6c80c5bc">
+        <source>The file matches the decisions you made.</source>
+        <target>Failas atitinka Jūsų priimtus sprendimus.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6c37a10934bd2de8ba395f99921b15a2">
+        <source>The list could not be fetched: %reason%</source>
+        <target>Nepavyko gauti sąrašo: %reason%</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="6c94f7fa72883946d6d32b60ff9d740a">
+        <source>The registry is empty. Reinstall the module to seed it.</source>
+        <target>Registras tuščias. Įdiekite modulį iš naujo, kad jis būtų užpildytas.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="ce4c0b6b7eb794ac0fe759646a6b3b54">
+        <source>The rules live in robots.txt. PrestaShop owns that file, so the module writes only its own block into it.</source>
+        <target>Taisyklės yra robots.txt faile. Šis failas priklauso PrestaShop, todėl modulis į jį įrašo tik savo bloką.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="26d91d0524fdc1dee950a6ade261b5df">
+        <source>There is no robots.txt in the shop root yet.</source>
+        <target>Parduotuvės šakniniame kataloge dar nėra robots.txt failo.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="0a58b6e2123fdaa68e30205a09d23de4">
+        <source>These settings apply to the whole installation. robots.txt sits in the shop root and there is one of it, so a per-shop choice here would promise something the file cannot deliver.</source>
+        <target>Šie nustatymai taikomi visai instaliacijai. robots.txt yra parduotuvės šakniniame kataloge ir jis vienas, todėl pasirinkimas atskirai kiekvienai parduotuvei čia žadėtų tai, ko failas negali įvykdyti.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="83bfc00fb5f947eb8026b04c6530de15">
+        <source>This fragment becomes the entry's fingerprint. From the moment you save it, any request whose header carries it counts as this bot. Leave the name without the version number, or the entry stops working when the vendor changes it.</source>
+        <target>Šis fragmentas taps įrašo atpažinimo ženklu. Nuo išsaugojimo kiekviena užklausa, kurios antraštėje jis yra, bus laikoma šiuo botu. Palikite pavadinimą be versijos numerio, kitaip įrašas nustos veikti, kai gamintojas jį pakeis.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5f700dd494bd7763c7e6391327ff137a">
+        <source>This one counts everybody, customers included. The traffic it guards against does not identify itself. A threshold set too low turns real customers away, and you hear about it from them, not from here. Leave it off unless you have a reason.</source>
+        <target>Ši riba skaičiuoja visus, įskaitant klientus. Srautas, nuo kurio ji saugo, neprisistato. Per žemai nustatyta riba atstumia tikrus klientus, ir apie tai sužinosite iš jų, ne iš čia. Palikite išjungtą, jei neturite priežasties.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2f3651c032fa2771c5fd433f916ed7d8">
+        <source>Traffic that announces itself as a machine but matches no entry. Add the ones you recognise.</source>
+        <target>Srautas, kuris prisistato kaip automatas, bet neatitinka jokio įrašo. Pridėkite tuos, kuriuos atpažįstate.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c3395bcfc661c37fcebdb286f6e0326e">
+        <source>Uninstall the module? Its rules stay in robots.txt until PrestaShop generates the file again (Shop Parameters &gt; Traffic &amp; SEO). After that every bot is allowed again.</source>
+        <target>Pašalinti modulį? Jo taisyklės liks robots.txt, kol PrestaShop iš naujo nesugeneruos failo (Parduotuvės nustatymai &gt; Srautas ir SEO). Po to visi botai vėl bus įleidžiami.</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="b4f9c9c0c8ac8a99e931ef9eef8872f8">
+        <source>Until the file answers, no rule in it reaches any bot. Whatever the decisions screen says.</source>
+        <target>Kol failas neatsako, jokia jame esanti taisyklė nepasiekia nė vieno boto, kad ir ką rodytų sprendimų ekranas.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="21d4be09479a2aac7d953f01386f49bb">
+        <source>Visit counter</source>
+        <target>Apsilankymų skaitiklis</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d7e637a6e9ff116de2fa89551240a94d">
+        <source>Visits</source>
+        <target>Apsilankymai</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a7768ba460bf1c0b9fc5b5f6917b84a5">
+        <source>What each bot sees</source>
+        <target>Ką mato kiekvienas botas</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="352f77ada89217d584f62d93bd062f49">
+        <source>What the module writes</source>
+        <target>Ką įrašo modulis</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="0c54f80910fb344fb8ec43be4ce6bcea">
+        <source>When this is off, the module stops adding its block the next time the file is generated, and every bot is allowed again. The decisions you made stay saved.</source>
+        <target>Kai tai išjungta, modulis nustoja pridėti savo bloką kitą kartą generuojant failą, ir visi botai vėl įleidžiami. Jūsų priimti sprendimai lieka išsaugoti.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="9870938b285b8adde5622ad7c38b6126">
+        <source>Where the entries come from. We do not maintain the list ourselves.</source>
+        <target>Iš kur gaunami įrašai. Sąrašo mes patys neprižiūrime.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b9fb1a7e01f4952e35d2a8cb5fa5db35">
+        <source>Whether the file on disk matches the decisions you made.</source>
+        <target>Ar diske esantis failas atitinka Jūsų priimtus sprendimus.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f26fd06e97d23284f70f61f21401829d">
+        <source>Without this the counter resets every minute and an address refused at second 59 is back at second 61.</source>
+        <target>Be šito skaitiklis nusinulina kas minutę, ir 59-ąją sekundę atmestas adresas 61-ąją grįžta.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a1915263415d561ab5f8c7a7fcaa60af">
+        <source>Writable</source>
+        <target>Įrašomas</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="18dc5dbd3ef7dc94ced40899ebaefd89">
+        <source>Write it now</source>
+        <target>Įrašyti dabar</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4abd5c867a651bc3538e042be65436d8">
+        <source>Write robots.txt</source>
+        <target>Įrašyti robots.txt</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="8d9f5fd9ba8cd17c186bd7f0e4e09b8b">
+        <source>Write the block</source>
+        <target>Įrašyti bloką</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="eba33c18efdd132ddd4895441412075b">
+        <source>You decided</source>
+        <target>Jūs nusprendėte</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b2aa57670705c55d4d77f6b4cfaea252">
+        <source>added by you</source>
+        <target>pridėjote Jūs</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="22ee71e9dcc9ca12fc313c6e1ce3f806">
+        <source>allowed</source>
+        <target>įleidžiamas</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b49a09fc4b63670ee9a64c46ce2a9f25">
+        <source>back to %what%</source>
+        <target>grįžti į: %what%</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="61326117ed4a9ddf3f754e71e119e5b3">
+        <source>blocked</source>
+        <target>užblokuotas</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="057519d7450a841a0d11c5341dfab78e">
+        <source>ignores robots.txt</source>
+        <target>ignoruoja robots.txt</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="8759c654b1660cf615ff74c3f15f5ded">
+        <source>managed by SEO settings</source>
+        <target>valdoma SEO nustatymuose</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="7fa3b767c460b54a2be4d49030b349c7">
+        <source>no</source>
+        <target>ne</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="e921ba084091eff2e94b29841ac9bd35">
+        <source>no group. Nothing forbidden</source>
+        <target>nėra grupės. Niekas nedraudžiama</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c2a43ad51c7f9eba3682d55fc0bf9a36">
+        <source>off the source list since %when%</source>
+        <target>nėra šaltinio sąraše nuo %when%</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="aa2646a667ee1cd83235786dccef4a26">
+        <source>robots.txt</source>
+        <target>robots.txt</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="fd1125a64b04ac9ae095c8a01d77127e">
+        <source>robots.txt could not be written. Check the file permissions in the shop root.</source>
+        <target>Nepavyko įrašyti robots.txt. Patikrinkite failo teises parduotuvės šakniniame kataloge.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="837d568b560a83ca5c4fd01afeda53bb">
+        <source>robots.txt does not carry the rules yet.</source>
+        <target>robots.txt dar neturi taisyklių.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3496d1f8e2fcbeb1cc4dcbf72f96d8d0">
+        <source>robots.txt still holds the previous rules.</source>
+        <target>robots.txt vis dar turi ankstesnes taisykles.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b57e6ad658b9dd4002a885e29d3588d6">
+        <source>robots.txt was written.</source>
+        <target>robots.txt įrašytas.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="5801a53f48789a4010a0208fafce0c9f">
+        <source>vendor docs</source>
+        <target>gamintojo dokumentacija</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a6105c0a611b41b08f1209506350279e">
+        <source>yes</source>
+        <target>taip</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="7412cdb2fc7a2cf96dcd58e56648d738">
+        <source>your choice</source>
+        <target>Jūsų pasirinkimas</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="853e0b6934a0808c20231177c795df2d">
+        <source>Invalid security token, please try again.</source>
+        <target>Neteisingas saugos raktas, bandykite dar kartą.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
