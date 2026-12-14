@@ -470,7 +470,7 @@ final class RobotsController extends QuinceController
     private function chrome(string $trasa): array
     {
         return [
-            'layoutTitle' => 'Robots & AI',
+            'layoutTitle' => $this->trans('Robots & AI', self::DOMENA),
             'layoutTitleDomain' => self::DOMENA,
             'quinceTabs' => [
                 ['label' => 'Robots', 'route' => 'quince_robots'],

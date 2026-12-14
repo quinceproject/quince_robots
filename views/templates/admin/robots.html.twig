@@ -105,7 +105,10 @@
 
                                 <div class="qc-rep-name" style="white-space:normal">
                                     {{ bot.label }}
-                                    {% if bot.vendor %}<span class="qc-rep-sub">{{ bot.vendor }}</span>{% endif %}
+                                    {# Producent i opis wpisów z rejestru leżą w tabeli po angielsku
+                                       (DefaultBots, spis online), więc tłumaczymy je przy wyświetlaniu.
+                                       Wpis dodany przez sprzedawcę zostaje tak, jak go wpisał. #}
+                                    {% if bot.vendor %}<span class="qc-rep-sub">{{ bot.source != 'custom' ? bot.vendor|trans : bot.vendor }}</span>{% endif %}
 
                                     {% if bot.source == 'custom' %}
                                         <span class="qc-badge">{{ 'added by you'|trans }}</span>
@@ -129,7 +132,7 @@
                                     {% endif %}
 
                                     {% if bot.description %}
-                                        <div class="qc-rep-sub">{{ bot.description }}</div>
+                                        <div class="qc-rep-sub">{{ bot.source != 'custom' ? bot.description|trans : bot.description }}</div>
                                     {% endif %}
 
                                     <span class="qc-var">{{ bot.token }}</span>

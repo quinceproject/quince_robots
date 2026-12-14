@@ -15,6 +15,7 @@ if (!defined('_PS_VERSION_')) {
     exit;
 }
 
+use Context;
 use Quince\Robots\Storage\Options;
 
 /**
@@ -127,7 +128,7 @@ final class Catalogue
         $boty = $dane['robots']['bots'] ?? null;
 
         if (!is_array($dane) || !is_array($boty)) {
-            return ['bots' => [], 'checked' => '', 'error' => 'The index does not carry a robot list in the expected format.'];
+            return ['bots' => [], 'checked' => '', 'error' => Context::getContext()->getTranslator()->trans('The index does not carry a robot list in the expected format.', [], 'Modules.Quincerobots.Admin')];
         }
 
         $wynik = ['bots' => $boty, 'checked' => date('Y-m-d H:i:s')];
@@ -156,7 +157,7 @@ final class Catalogue
     private static function pobierz(string $adres): array
     {
         if (!function_exists('curl_init')) {
-            return ['body' => '', 'error' => 'The cURL extension is not available on this server.'];
+            return ['body' => '', 'error' => Context::getContext()->getTranslator()->trans('The cURL extension is not available on this server.', [], 'Modules.Quincerobots.Admin')];
         }
 
         $uchwyt = curl_init($adres);
@@ -176,7 +177,7 @@ final class Catalogue
         curl_close($uchwyt);
 
         if ($tresc === false) {
-            return ['body' => '', 'error' => $blad !== '' ? $blad : 'Could not reach the index.'];
+            return ['body' => '', 'error' => $blad !== '' ? $blad : Context::getContext()->getTranslator()->trans('Could not reach the index.', [], 'Modules.Quincerobots.Admin')];
         }
 
         // Spis powstaje przy pierwszym wydaniu. Zanim to nastąpi, jego brak jest
@@ -186,7 +187,7 @@ final class Catalogue
         }
 
         if ($kod < 200 || $kod >= 300) {
-            return ['body' => '', 'error' => 'The index answered ' . $kod . '.'];
+            return ['body' => '', 'error' => Context::getContext()->getTranslator()->trans('The index answered %code%.', ['%code%' => $kod], 'Modules.Quincerobots.Admin')];
         }
 
         return ['body' => (string) $tresc, 'error' => ''];

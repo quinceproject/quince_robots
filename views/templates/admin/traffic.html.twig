@@ -64,7 +64,7 @@
                                     <td>
                                         {{ bot ? bot.label : row.bot_key }}
                                         {% if bot and bot.vendor %}
-                                            <div class="qc-rep-sub">{{ bot.vendor }}</div>
+                                            <div class="qc-rep-sub">{{ bot.source != 'custom' ? bot.vendor|trans : bot.vendor }}</div>
                                         {% endif %}
                                     </td>
                                     <td>

@@ -16,6 +16,7 @@ if (!defined('_PS_VERSION_')) {
 }
 
 use Configuration;
+use Context;
 use Quince\Robots\Registry\BotRegistry;
 use Tools;
 
@@ -118,7 +119,7 @@ final class RobotsTest
     private function pobierz(string $adres): array
     {
         if (!function_exists('curl_init')) {
-            return ['body' => '', 'status' => 0, 'error' => 'The cURL extension is not available on this server.'];
+            return ['body' => '', 'status' => 0, 'error' => Context::getContext()->getTranslator()->trans('The cURL extension is not available on this server.', [], 'Modules.Quincerobots.Admin')];
         }
 
         $uchwyt = curl_init($adres);
@@ -143,11 +144,11 @@ final class RobotsTest
         curl_close($uchwyt);
 
         if ($tresc === false) {
-            return ['body' => '', 'status' => $kod, 'error' => $blad !== '' ? $blad : 'Could not fetch the file.'];
+            return ['body' => '', 'status' => $kod, 'error' => $blad !== '' ? $blad : Context::getContext()->getTranslator()->trans('Could not fetch the file.', [], 'Modules.Quincerobots.Admin')];
         }
 
         if ($kod !== 200) {
-            return ['body' => '', 'status' => $kod, 'error' => 'The server answered ' . $kod . '.'];
+            return ['body' => '', 'status' => $kod, 'error' => Context::getContext()->getTranslator()->trans('The server answered %code%.', ['%code%' => $kod], 'Modules.Quincerobots.Admin')];
         }
 
         return ['body' => (string) $tresc, 'status' => $kod, 'error' => ''];

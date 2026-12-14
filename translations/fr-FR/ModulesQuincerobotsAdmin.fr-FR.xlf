@@ -407,6 +407,11 @@
         <target>Robots et IA</target>
         <note>quince_robots.php</note>
       </trans-unit>
+      <trans-unit id="a3ab185b1168ed94ad2365b4e9620d68">
+        <source>Robots and AI</source>
+        <target>Robots et IA</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
       <trans-unit id="71febf8b65f9145a1fbe08ab72364839">
         <source>SEO settings</source>
         <target>Paramètres SEO</target>
@@ -711,6 +716,1131 @@
         <source>Invalid security token, please try again.</source>
         <target>Jeton de sécurité non valide, veuillez réessayer.</target>
         <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>Paramètres</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <!-- Zakładki modułu na pasku zakładek (RobotsController, quinceTabs) -->
+      <trans-unit id="000fecfcd9ed8119c3841ca87d49d291">
+        <source>Robots</source>
+        <target>Robots</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="e7935ae6c516d89405ec532359d2d75a">
+        <source>Traffic</source>
+        <target>Trafic</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="0cbc6611f5540bd0809a388dc95a615b">
+        <source>Test</source>
+        <target>Test</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <!-- Rejestr robotów: opisy wpisów wbudowanych (src/Registry/DefaultBots.php), tłumaczone przy wyświetlaniu w robots.html.twig -->
+      <trans-unit id="0b30126c9e0b86d32486b8575878e9be">
+        <source>Indexes pages for Google Search.</source>
+        <target>Indexe les pages pour la recherche Google.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d683fd5a87812fec1c135daaadc93efc">
+        <source>Indexes pages for Bing.</source>
+        <target>Indexe les pages pour Bing.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="1ed3a928ff523e960569f524fa2b66e0">
+        <source>Indexes pages for DuckDuckGo.</source>
+        <target>Indexe les pages pour DuckDuckGo.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="02ca7a9027ae5ca45e7bff5931525c36">
+        <source>Indexes pages for Siri and Spotlight suggestions.</source>
+        <target>Indexe les pages pour les suggestions de Siri et de Spotlight.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e8a5871c64dce00c4316d37bcf9cb6bb">
+        <source>Builds the search index behind ChatGPT answers, which link back to the source.</source>
+        <target>Construit l'index de recherche utilisé par les réponses de ChatGPT, qui renvoient vers la source.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="dedd2d62bae48f794d5e7999b735c24b">
+        <source>Fetches a page because a person asked ChatGPT about it right now.</source>
+        <target>Récupère une page parce qu'une personne vient d'interroger ChatGPT à son sujet.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c08bcfbcf83e2057a115971800a5d183">
+        <source>Indexes pages for Perplexity answers, with a link to the source.</source>
+        <target>Indexe les pages pour les réponses de Perplexity, avec un lien vers la source.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e69ad67c517dec14a3eb7c1dd035f755">
+        <source>Fetches a page because a person asked Claude about it right now.</source>
+        <target>Récupère une page parce qu'une personne vient d'interroger Claude à son sujet.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="13066a7810bc5b0b93e1d475bd0be56c">
+        <source>Builds the search index behind Claude answers.</source>
+        <target>Construit l'index de recherche utilisé par les réponses de Claude.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9db4c2fddee008bbf4f5d305c1171517">
+        <source>Collects pages that Alexa quotes when answering questions.</source>
+        <target>Collecte les pages qu'Alexa cite pour répondre aux questions.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="1bfadb9b34ad13b8e25871f9f901965f">
+        <source>AddSearchBot is a web crawler that indexes website content for AddSearch's AI-powered site search solution, collecting data to provide fast and accurate search results.</source>
+        <target>AddSearchBot est un robot d'exploration qui indexe le contenu des sites pour la solution de recherche sur site d'AddSearch, basée sur l'IA. Il collecte des données pour fournir des résultats rapides et pertinents.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="941b6574647efb1719b54f3d96f4c822">
+        <source>Ai2Bot-DeepResearchEval is operated by Ai2, a non-profit AI research institute.</source>
+        <target>Ai2Bot-DeepResearchEval est exploité par Ai2, un institut de recherche à but non lucratif consacré à l'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6d8a2e2b259b783747d7c12dd15dc464">
+        <source>Builds an index of public pages and serves them to AI agents as extracted, readable text with attribution and a link back to the source.</source>
+        <target>Construit un index de pages publiques et les fournit aux agents IA sous forme de texte extrait et lisible, avec mention de la source et un lien vers celle-ci.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fdc814d201fb707ad6facee9140a5938">
+        <source>Amazon Kendra is a highly accurate intelligent search service that enables your users to search unstructured data using natural language.</source>
+        <target>Amazon Kendra est un service de recherche intelligent qui permet d'interroger des données non structurées en langage naturel.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d4b4dbe7f07c9a395fa7f542cdae6bed">
+        <source>amazon-QBusiness is an Amazon Q Business web crawler that fetches and indexes web content for Amazon Q Business applications.</source>
+        <target>amazon-QBusiness est un robot d'exploration d'Amazon Q Business qui récupère et indexe le contenu des sites pour les applications Amazon Q Business.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c6979f7902aa4ea51ca0a8992856b4a6">
+        <source>AmazonBuyForMe is an Amazon bot that crawls websites as part of the Amazon Buy For Me service.</source>
+        <target>AmazonBuyForMe est un robot d'Amazon qui explore les sites dans le cadre du service Amazon Buy For Me.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a3af18f0bae30a513f5a2039e6b66072">
+        <source>Amzn-User is an AI assistant operated by Amazon, used for fetching web content to answer user queries through Alexa and other Amazon AI services.</source>
+        <target>Amzn-User est un assistant IA d'Amazon qui récupère le contenu des sites pour répondre aux questions des utilisateurs via Alexa et d'autres services IA d'Amazon.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f1bc90c1d36d6420a0ac17610b176790">
+        <source>Anomura is Direqt's search crawler, it discovers and indexes pages their customers websites.</source>
+        <target>Anomura est le robot de recherche de Direqt ; il découvre et indexe les pages des sites de ses clients.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3d9dcdac5b8e5b8eb446d48a1352c7e1">
+        <source>atlassian-bot is a web crawler used to index website content for its AI search, assistants and agents available in its Rovo GenAI product.</source>
+        <target>atlassian-bot est un robot d'exploration qui indexe le contenu des sites pour la recherche IA, les assistants et les agents de son produit Rovo GenAI.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="7bcb085175ce22e9b76864ebc750af38">
+        <source>bigsur.ai is a web crawler operated by Big Sur AI that fetches website content to enable AI-powered web agents, sales assistants, and content marketing solutions for busi…</source>
+        <target>bigsur.ai est un robot d'exploration de Big Sur AI qui récupère le contenu des sites pour des agents web IA, des assistants de vente et des solutions de marketing de contenu pour les entr…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="05a91083660b193a4f475126002729ea">
+        <source>BuddyBot is a voice-controlled AI learning companion targeted at childhooded STEM education.</source>
+        <target>BuddyBot est un compagnon d'apprentissage IA à commande vocale, destiné à l'enseignement des sciences et techniques aux enfants.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9ee6749559e5105ac8a9fd5d62853e9a">
+        <source>ChatGPT Agent is an AI agent created by OpenAI that can use a web browser.</source>
+        <target>ChatGPT Agent est un agent IA créé par OpenAI, capable d'utiliser un navigateur web.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4f2a65a36651c55508332aa303bbe102">
+        <source>Claude Code is an AI coding agent by Anthropic that can build, debug, and ship code directly from the terminal, handling tasks like codebase onboarding, multi-file edits,…</source>
+        <target>Claude Code est un agent de programmation IA d'Anthropic qui peut écrire, déboguer et déployer du code directement depuis le terminal, en prenant en charge des tâches comme la prise en main d'une base de code, les modifications sur plusieurs fichiers,…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="bf426b476f85754ea7ed80cc9d41ff65">
+        <source>Claude-Web is an AI-related agent operated by Anthropic.</source>
+        <target>Claude-Web est un agent lié à l'IA, exploité par Anthropic.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="159155f489b3c3eb0cb0a1ab226f25c4">
+        <source>AutoRAG is an all-in-one AI search solution.</source>
+        <target>AutoRAG est une solution de recherche IA tout-en-un.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d37a607bc0d28054473811b8af5842b5">
+        <source>Retrieves data based on user prompts.</source>
+        <target>Récupère des données à partir des requêtes des utilisateurs.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6fbf876bbfe2fd206c3ec613a8d8a5a0">
+        <source>Cursor is an AI coding agent that helps write, edit, and understand code.</source>
+        <target>Cursor est un agent de programmation IA qui aide à écrire, modifier et comprendre du code.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="669d42ced27e081c6c28ff14c6012af0">
+        <source>Devin is a software engineering AI assistant that can browse websites and perform web-based tasks, functioning as a collaborative AI teammate for engineering teams.</source>
+        <target>Devin est un assistant IA d'ingénierie logicielle qui peut parcourir des sites et effectuer des tâches sur le web, en tant que coéquipier IA des équipes de développement.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9cbf446d8a2cbba377b9861be02e57f0">
+        <source>DuckAssistBot is a web crawler that scans websites to collect content for DuckDuckGo's AI-assisted answers feature, which generates brief responses to search queries usin…</source>
+        <target>DuckAssistBot est un robot d'exploration qui parcourt les sites pour collecter du contenu destiné aux réponses assistées par IA de DuckDuckGo, qui génèrent de brèves réponses aux recherches à l'aide…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="89044642885ed812d880a0d827fd4530">
+        <source>ExaSearchBot is a web crawler operated by Exa that discovers and indexes public web pages so their content can be found, retrieved, and cited through Exa.</source>
+        <target>ExaSearchBot est un robot d'exploration d'Exa qui découvre et indexe les pages web publiques afin que leur contenu puisse être trouvé, récupéré et cité via Exa.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="daa3e463f5d18eacc87839b75e8ada05">
+        <source>GeistHaus-PageFetcher is a web crawler operated by GeistHaus, a company developing AI systems for therapy and psychological assessment.</source>
+        <target>GeistHaus-PageFetcher est un robot d'exploration de GeistHaus, une entreprise qui développe des systèmes d'IA pour la thérapie et l'évaluation psychologique.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a97877ea26d5a0fae7ab288b1d14f6fc">
+        <source>Gemini-Deep-Research is the agent responsible for collecting and scanning resources used in Google Gemini's Deep Research feature, which acts as a personal research assis…</source>
+        <target>Gemini-Deep-Research est l'agent chargé de collecter et d'analyser les sources utilisées par la fonction Deep Research de Google Gemini, qui fait office d'assistant de recherche perso…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="851dc5da9544b66890f801ab50cd9f22">
+        <source>Google-Agent is used by agents hosted on Google infrastructure to navigate the web and perform actions upon user request.</source>
+        <target>Google-Agent est utilisé par des agents hébergés sur l'infrastructure de Google pour naviguer sur le web et effectuer des actions à la demande de l'utilisateur.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="21b2757ac7c4ba0e5f2ad5bd68017c3a">
+        <source>Gemini CLI is an AI coding agent by Google that can query and edit large codebases, generate apps from images or PDFs, and automate complex workflows directly from the te…</source>
+        <target>Gemini CLI est un agent de programmation IA de Google qui peut interroger et modifier de grandes bases de code, générer des applications à partir d'images ou de PDF et automatiser des tâches complexes directement depuis le te…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3e3625b8c38d52b0b5523b6e1438de1c">
+        <source>Google-NotebookLM is an AI-powered research and note-taking assistant that helps users synthesize information from uploaded sources like documents, transcripts, or web co…</source>
+        <target>Google-NotebookLM est un assistant IA de recherche et de prise de notes qui aide à synthétiser les informations de sources importées, comme des documents, des transcriptions ou des contenus w…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cf74182eeb33e159815cb799b7c2f5ef">
+        <source>GoogleAgent-Mariner is an AI agent created by Google that can use a web browser.</source>
+        <target>GoogleAgent-Mariner est un agent IA créé par Google, capable d'utiliser un navigateur web.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="784bb7685c92752a27f5569a04918b22">
+        <source>GoogleAgent-URLContext is a web fetcher operated by Google that retrieves web content on behalf of Gemini API users.</source>
+        <target>GoogleAgent-URLContext est un outil de Google qui récupère le contenu des sites pour le compte des utilisateurs de l'API Gemini.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d9cd88d5798ebf29e17c8f6f3b1ca2ef">
+        <source>kagi-fetcher is an AI Assistant operated by Kagi that fetches web content to answer user queries through Kagi AI, their suite of AI-powered tools including Assistant, Res…</source>
+        <target>kagi-fetcher est un assistant IA de Kagi qui récupère le contenu des sites pour répondre aux questions dans Kagi AI, sa suite d'outils IA comprenant notamment Assistant, Res…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d5886c56f2dff0cd23f93de524b736ad">
+        <source>Kimi-User is a web crawler operated by Moonshot AI that fetches web content on behalf of users interacting with Kimi.</source>
+        <target>Kimi-User est un robot d'exploration de Moonshot AI qui récupère le contenu des sites pour le compte des utilisateurs qui dialoguent avec Kimi.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a550500251d8808cbed4ff33263a5123">
+        <source>KlaviyoAIBot is Klaviyo's web crawler that fetches publicly available pages from domains explicitly connected to user accounts to power the Kai Customer Agent feature.</source>
+        <target>KlaviyoAIBot est le robot d'exploration de Klaviyo qui récupère des pages publiques sur les domaines explicitement liés aux comptes utilisateurs, pour la fonction Kai Customer Agent.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a419b3a4ae9f52b816e1f5425d84344a">
+        <source>LinerBot is the web crawler used by Liner AI assistant to gather information from academic sources and websites to provide accurate answers with line-by-line source citat…</source>
+        <target>LinerBot est le robot d'exploration de l'assistant IA Liner, qui collecte des informations dans des sources académiques et sur des sites pour fournir des réponses précises avec citation des sources ligne par li…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cd2e113f596a87a60122c6ed1b48fae6">
+        <source>Manus-User is a browser-enabled AI agent operated by Butterfly Effect, a company based in China.</source>
+        <target>Manus-User est un agent IA doté d'un navigateur, exploité par Butterfly Effect, une entreprise basée en Chine.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9a9861d9494115184edc8c3cbdedfe19">
+        <source>meta-externalfetcher is used by Meta to perform user-initiated fetches of individual links from AI assistant product functions.</source>
+        <target>meta-externalfetcher est utilisé par Meta pour récupérer des liens individuels à la demande des utilisateurs des fonctions d'assistant IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6a473df1d9515fdfd549babf8fcac4af">
+        <source>As per their documentation, "The Meta-WebIndexer crawler navigates the web to improve Meta AI search result quality for users.</source>
+        <target>Selon sa documentation : « Le robot Meta-WebIndexer parcourt le web pour améliorer la qualité des résultats de recherche de Meta AI pour les utilisateurs.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="281fba96459ba3d680543280559d02b9">
+        <source>MistralAI-User is Mistral's AI assistant bot that performs web browsing and data gathering tasks for users in Le Chat, including opening web pages and retrieving informat…</source>
+        <target>MistralAI-User est le robot de l'assistant IA de Mistral qui navigue sur le web et collecte des données pour les utilisateurs de Le Chat, notamment en ouvrant des pages et en récupérant des informat…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="41d418443330461037d5762e0f445ce2">
+        <source>NotebookLM is an AI-powered research and note-taking assistant that helps users synthesize information from their own uploaded sources, such as documents, transcripts, or web content.</source>
+        <target>NotebookLM est un assistant IA de recherche et de prise de notes qui aide à synthétiser les informations de ses propres sources importées, comme des documents, des transcriptions ou des contenus web.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="aee52e91936ee4b2f1d886c17b18ac50">
+        <source>Nova Act is an AI agent created by Amazon that can use a web browser.</source>
+        <target>Nova Act est un agent IA créé par Amazon, capable d'utiliser un navigateur web.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ef7125351070fc55781c0574a83d0ba0">
+        <source>OpenCode is an open-source AI coding agent that helps developers write code from the terminal, IDE, or desktop, supporting multiple LLM providers and local models.</source>
+        <target>OpenCode est un agent de programmation IA open source qui aide les développeurs à écrire du code depuis le terminal, l'IDE ou une application de bureau, et prend en charge plusieurs fournisseurs de LLM ainsi que des modèles locaux.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9655a00cde2465870185562cafe4e29c">
+        <source>Operator is an AI agent created by OpenAI that can use a web browser.</source>
+        <target>Operator est un agent IA créé par OpenAI, capable d'utiliser un navigateur web.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="550cb3c8d66ed00422bfa9276712287e">
+        <source>Perplexity-User supports user actions within Perplexity.</source>
+        <target>Perplexity-User prend en charge les actions des utilisateurs dans Perplexity.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6fc073a0db0920520f40d276dbb96998">
+        <source>Operated by Huawei to provide search and AI assistant services.</source>
+        <target>Exploité par Huawei pour fournir des services de recherche et d'assistant IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="73f9bed82c5dddc240f1b6d4446b29ad">
+        <source>Phind is an AI-powered answer engine designed for developers, offering technical answers and code examples.</source>
+        <target>Phind est un moteur de réponses basé sur l'IA, conçu pour les développeurs, qui fournit des réponses techniques et des exemples de code.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2fa5794115e905e2f2d53180145e5ede">
+        <source>Poggio-Citations is a web crawler operated by Poggio, a company that provides AI sales enablement tools for creating tailored narratives, business cases, and account plan…</source>
+        <target>Poggio-Citations est un robot d'exploration de Poggio, une entreprise qui propose des outils IA d'aide à la vente pour créer des argumentaires sur mesure, des analyses de rentabilité et des plans de compte…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3cab2c977661909cd738de2c4ed9727e">
+        <source>Lab focused on scaling the interpretability research necessary to make better AI systems possible.</source>
+        <target>Laboratoire qui développe à grande échelle la recherche en interprétabilité nécessaire pour concevoir de meilleurs systèmes d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cb847894986b9134e0cda82bfe67b6c5">
+        <source>QualifiedBot is Qualified's web crawler that analyzes customer websites to provide contextual information for their AI-powered chatbots and conversational marketing platf…</source>
+        <target>QualifiedBot est le robot d'exploration de Qualified qui analyse les sites de ses clients pour fournir du contexte à ses chatbots IA et à sa plateforme de marketing conversationn…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8be951d2b2afd286b7abddb3992aae6d">
+        <source>An undocumented crawler whose user agent links to Reflection, a company that builds AI models.</source>
+        <target>Robot non documenté dont l'identifiant renvoie vers Reflection, une entreprise qui conçoit des modèles d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="27a7b658022d069f3c18b810f6c2bea4">
+        <source>Shap-User accesses web content on behalf of users of Parallel Web Systems products.</source>
+        <target>Shap-User accède au contenu des sites pour le compte des utilisateurs des produits Parallel Web Systems.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d41843d583069cb69abd2fa9540acb26">
+        <source>TongyiBot is a web crawler operated by Alibaba that fetches web content for the Tongyi Qianwen assistant and related Qwen-generated answers.</source>
+        <target>TongyiBot est un robot d'exploration d'Alibaba qui récupère le contenu des sites pour l'assistant Tongyi Qianwen et les réponses générées par Qwen.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2019947d8e71483dcd6230d083d8fb63">
+        <source>TwinAgent is operated by Twin, a platform that creates automated workers to perform tasks by integrating with APIs and controlling web applications through browser automa…</source>
+        <target>TwinAgent est exploité par Twin, une plateforme qui crée des travailleurs automatisés effectuant des tâches via des API et en pilotant des applications web par automatisation du navig…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e7d906c768325596b8c918cbbd8a1907">
+        <source>UseAI is a web crawler associated with Use AI, a platform that provides an AI workspace where users can chat with AI models, research the web, and perform various tasks.</source>
+        <target>UseAI est un robot d'exploration associé à Use AI, une plateforme offrant un espace de travail IA où l'on peut discuter avec des modèles d'IA, faire des recherches sur le web et effectuer diverses tâches.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="28a6f4a9a3c3dd13f452dabe0e3696d2">
+        <source>YiyanBot is a web crawler operated by Baidu that fetches web content for the yiyan.baidu.com assistant and related ERNIE-generated answers.</source>
+        <target>YiyanBot est un robot d'exploration de Baidu qui récupère le contenu des sites pour l'assistant yiyan.baidu.com et les réponses générées par ERNIE.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9d55bf7fe5c462a963c664de49e52a00">
+        <source>Collects pages to train OpenAI models.</source>
+        <target>Collecte des pages pour entraîner les modèles d'OpenAI.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b94e31c1fe70fc368e2476c63d1570d6">
+        <source>Collects pages to train Anthropic models.</source>
+        <target>Collecte des pages pour entraîner les modèles d'Anthropic.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3355c4c4101b7a3db723ada38a111cf0">
+        <source>Older name of the Anthropic collector; still seen in logs.</source>
+        <target>Ancien nom du robot de collecte d'Anthropic ; apparaît encore dans les journaux.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a63d02401665038c95bcc87391b8594c">
+        <source>Decides whether pages feed Gemini training. Blocking it does not affect Search.</source>
+        <target>Détermine si les pages servent à l'entraînement de Gemini. Le bloquer n'a aucun effet sur la recherche Google.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="de77c6f6b1707fa0e410867d744e354a">
+        <source>Builds the public Common Crawl dataset, which many model builders use.</source>
+        <target>Constitue le jeu de données public Common Crawl, utilisé par de nombreux concepteurs de modèles.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9bf1fcd1c83cd5e7ee2000fff5aa10f0">
+        <source>Collects pages to train ByteDance models.</source>
+        <target>Collecte des pages pour entraîner les modèles de ByteDance.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a365fa320811a1659e268a821a9f5d63">
+        <source>Collects pages to train Meta models.</source>
+        <target>Collecte des pages pour entraîner les modèles de Meta.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="94a09dedb5e5cb5914089dc4a03067f8">
+        <source>Decides whether pages feed Apple model training. Blocking it does not affect Siri.</source>
+        <target>Détermine si les pages servent à l'entraînement des modèles d'Apple. Le bloquer n'a aucun effet sur Siri.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="bc1bc2060d656133d220b3a82237b46c">
+        <source>Scrapes data for AI news aggregation and republishing.</source>
+        <target>Récupère des données pour agréger et republier des actualités sur l'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e1918292a1a505890eee79cabbd4b26d">
+        <source>Explores 'certain domains' to find web content.</source>
+        <target>Explore « certains domaines » pour trouver du contenu web.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8c240fad3e99060b361b8dc5a88ae856">
+        <source>Scrapes data for AI systems.</source>
+        <target>Récupère des données pour des systèmes d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8db1c620b991c334908fe7918120cd01">
+        <source>Scrapes website and provides AI summary.</source>
+        <target>Récupère le site et en fournit un résumé par IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2e3a835b925e34b5c605a7181af11d1d">
+        <source>ApifyBot is a web scraping and data extraction crawler by Apify that collects website content for use in AI, LLMs, RAG, and automation workflows.</source>
+        <target>ApifyBot est un robot d'extraction de données d'Apify qui collecte le contenu des sites pour l'IA, les LLM, le RAG et l'automatisation.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="997c6a1952503748843162368aeab718">
+        <source>ApifyWebsiteContentCrawler is a web crawler by Apify that extracts and downloads full website content for use in AI, data analysis, and automation workflows.</source>
+        <target>ApifyWebsiteContentCrawler est un robot d'exploration d'Apify qui extrait et télécharge l'intégralité du contenu des sites pour l'IA, l'analyse de données et l'automatisation.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="dfc8520c6c056220038751a5f62e0368">
+        <source>Awario is an AI data scraper operated by Awario.</source>
+        <target>Awario est un outil de collecte de données pour l'IA, exploité par Awario.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="40449eb32c36330d225f7b537d06da5d">
+        <source>Connects to and crawls URLs that have been selected for use in a user's AWS bedrock application.</source>
+        <target>Se connecte aux URL sélectionnées pour l'application AWS Bedrock d'un utilisateur et les explore.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f3427dd0e3d4096d45dff487c6fc5370">
+        <source>Bravebot is a web crawler by Brave that indexes pages for Brave Search, providing search data and AI-optimized context to power chatbots, agents, and RAG pipelines.</source>
+        <target>Bravebot est un robot d'exploration de Brave qui indexe les pages pour Brave Search et fournit des données de recherche ainsi qu'un contexte optimisé pour l'IA aux chatbots, aux agents et aux pipelines RAG.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="32a638f79eac7c279cc1a7517c4eb2a0">
+        <source>Brightbot is a web data collection crawler by Bright Data that extracts and structures public website content at scale, providing AI-ready data for model training, RAG pi…</source>
+        <target>Brightbot est un robot de collecte de données de Bright Data qui extrait et structure à grande échelle le contenu public des sites, fournissant des données prêtes pour l'entraînement de modèles, les pipelines RAG…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="df72b172914ba8f6b343661835c98f6a">
+        <source>CloudVertexBot is a Google-operated crawler available to site owners to request targeted crawls of their own sites for AI training purposes on the Vertex AI platform.</source>
+        <target>CloudVertexBot est un robot d'exploration de Google que les propriétaires de sites peuvent solliciter pour explorer leurs propres sites à des fins d'entraînement d'IA sur la plateforme Vertex AI.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a335841899e90e69cc92410d895fbcf5">
+        <source>cohere-training-data-crawler is a web crawler operated by Cohere to download training data for its LLMs (Large Language Models) that power its enterprise AI products.</source>
+        <target>cohere-training-data-crawler est un robot d'exploration de Cohere qui télécharge des données d'entraînement pour ses LLM (grands modèles de langage), sur lesquels reposent ses produits d'IA pour les entreprises.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="befd8977dce622a31aa2be75cd795ac2">
+        <source>Scrapes data for AI training in Japanese language.</source>
+        <target>Récupère des données pour entraîner l'IA en langue japonaise.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="badb5123a68ca855c1d72d26479b0176">
+        <source>CragCrawler is a web scraping bot operated by CragSoftware, a Brazil-based software company specializing in data engineering and AI web scraping services.</source>
+        <target>CragCrawler est un robot d'extraction de données de CragSoftware, une société de logiciels brésilienne spécialisée dans l'ingénierie des données et l'extraction de données web pour l'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="604dd0bf5069dbb56aa817d0b97d12b0">
+        <source>Crawlspace is a web crawler platform that fetches and extracts website content for AI agents, RAG applications, and structured data workflows.</source>
+        <target>Crawlspace est une plateforme d'exploration qui récupère et extrait le contenu des sites pour les agents IA, les applications RAG et le traitement de données structurées.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b8148b0878ce98cafcf93e2f6f0b14f3">
+        <source>Datenbank Crawler is an AI data scraper operated by Datenbank.</source>
+        <target>Datenbank Crawler est un outil de collecte de données pour l'IA, exploité par Datenbank.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="36832f11be389ee9b78fba775b3e0436">
+        <source>DeepSeekBot is a web crawler used by DeepSeek to train its language models and improve its AI products.</source>
+        <target>DeepSeekBot est un robot d'exploration utilisé par DeepSeek pour entraîner ses modèles de langage et améliorer ses produits d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="11ae9d4c5fa1526ffe41272dee21108a">
+        <source>Diffbot is a web crawler that extracts and structures website content using AI-powered visual understanding, providing knowledge graph data for applications like market i…</source>
+        <target>Diffbot est un robot d'exploration qui extrait et structure le contenu des sites grâce à une compréhension visuelle basée sur l'IA, et fournit des données de graphe de connaissances pour des usages comme l'étude de mar…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="1b4e93794cd12f9199d8d8215344439a">
+        <source>Echobot Bot is an AI data scraper operated by Echobox.</source>
+        <target>Echobot Bot est un outil de collecte de données pour l'IA, exploité par Echobox.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="88a314ef584e5ed2cafd1fb7d41ba3a1">
+        <source>Supports company's AI-powered social and email management products.</source>
+        <target>Prend en charge les produits de l'entreprise basés sur l'IA pour la gestion des réseaux sociaux et des e-mails.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f0744452cd0741057cf051535122f75c">
+        <source>ExaBot is a web crawler that indexes web content to power Exa's AI search engine and semantic search APIs for AI applications.</source>
+        <target>ExaBot est un robot d'exploration qui indexe le contenu web pour le moteur de recherche IA d'Exa et ses API de recherche sémantique destinées aux applications d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b9be8a9c822148a398675381bd08fce4">
+        <source>Officially used for training Meta "speech recognition technology," unknown if used to train Meta AI specifically.</source>
+        <target>Officiellement utilisé pour entraîner la « technologie de reconnaissance vocale » de Meta ; on ne sait pas s'il sert aussi à entraîner Meta AI.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fc49cfb624ef652517bc1e0f473d390b">
+        <source>Scrapes data for AI training.</source>
+        <target>Récupère des données pour l'entraînement de l'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0378a2e027e46da8375237f3aff2300f">
+        <source>FirecrawlAgent is a web crawler operated by Firecrawl that extracts web content and converts it into structured data for use in LLM and AI applications.</source>
+        <target>FirecrawlAgent est un robot d'exploration de Firecrawl qui extrait le contenu des sites et le convertit en données structurées pour les applications de LLM et d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6cac55a5eb120c62de01e0535207a1c4">
+        <source>We are using the data from the crawler to build datasets for machine learning experiments.</source>
+        <target>Les données de ce robot servent à constituer des jeux de données pour des expériences d'apprentissage automatique.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="7d3d1afa88fa5f61343925a72933c6d6">
+        <source>Google-CloudVertexBot crawls sites on the site owners' request when building Vertex AI Agents.</source>
+        <target>Google-CloudVertexBot explore les sites à la demande de leurs propriétaires lorsqu'ils créent des agents Vertex AI.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9e840924ef359978a285b091675e72f3">
+        <source>"Used by various product teams for fetching publicly accessible content from sites.</source>
+        <target>« Utilisé par diverses équipes produit pour récupérer du contenu accessible publiquement sur les sites.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="eac5229d06d566c77bf66418f8f96411">
+        <source>Henkbot crawls the web on behalf of Valyu, an AI search infrastructure provider that indexes content for use in AI-powered retrieval pipelines.</source>
+        <target>Henkbot explore le web pour le compte de Valyu, un fournisseur d'infrastructure de recherche IA qui indexe du contenu pour des pipelines de récupération basés sur l'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a0890232998d9006dd3a6d5d98d8be8d">
+        <source>Use the collected data for artificial intelligence technologies; provide data to third parties, including commercial companies; those companies can use the data for their own business.</source>
+        <target>Les données collectées servent aux technologies d'intelligence artificielle et sont transmises à des tiers, y compris des entreprises commerciales, qui peuvent les utiliser pour leurs propres activités.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="946e9369d7acb26af535e87d53417d70">
+        <source>Once images and text are downloaded from a webpage, ImageSift analyzes this data from the page and stores the information in an index.</source>
+        <target>Une fois les images et le texte d'une page téléchargés, ImageSift analyse ces données et enregistre les informations dans un index.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9d865a2ad2a6f4cff888be7ed9534531">
+        <source>Downloads large sets of images into datasets for LLM training or other purposes.</source>
+        <target>Télécharge de grandes quantités d'images dans des jeux de données destinés à l'entraînement de LLM ou à d'autres usages.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b3f57233e0bd13fdd2c9470f6ba84407">
+        <source>Used to train machine learning based models to quantify cyber risk.</source>
+        <target>Sert à entraîner des modèles d'apprentissage automatique qui évaluent le cyber-risque.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9e38561546ad45330ed86e29bbb1648d">
+        <source>Kangaroo Bot is used by the company Kangaroo LLM to download data to train AI models tailored to Australian language and culture.</source>
+        <target>Kangaroo Bot est utilisé par l'entreprise Kangaroo LLM pour télécharger des données afin d'entraîner des modèles d'IA adaptés à la langue et à la culture australiennes.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4978dd39116d4617a6211c92784b83a3">
+        <source>LAIONDownloader is a bot by LAION, a non-profit organization that provides datasets, tools and models to liberate machine learning research.</source>
+        <target>LAIONDownloader est un robot de LAION, une organisation à but non lucratif qui met à disposition des jeux de données, des outils et des modèles pour libérer la recherche en apprentissage automatique.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="48ad58b14439d3a4fdc3d1323e0ec1f9">
+        <source>Lightpanda is a custom-built headless browser designed for AI and automation.</source>
+        <target>Lightpanda est un navigateur headless développé sur mesure, conçu pour l'IA et l'automatisation.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fa24204d70fb807a865974f18fd9eeef">
+        <source>Linguee Bot is a web crawler used by Linguee to gather training data for its AI powered translation service.</source>
+        <target>Linguee Bot est un robot d'exploration utilisé par Linguee pour collecter des données d'entraînement pour son service de traduction basé sur l'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f6092ced2374fab3d355d3ce90e15ebf">
+        <source>Mozilla-Tabstack is an AI agent operated by Mozilla that performs programmatic, AI-driven interactions with web content through Tabstack.</source>
+        <target>Mozilla-Tabstack est un agent IA de Mozilla qui interagit de manière programmatique avec le contenu web, à l'aide de l'IA, via Tabstack.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c1f73f8ea97b4ed2529471caa5127561">
+        <source>Operator and data use is unclear at this time.</source>
+        <target>L'exploitant et l'usage des données sont inconnus pour le moment.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c80b17c807971a29e2054f5a3cadac31">
+        <source>'Naget revolutionizes content discovery through an AI-powered ecosystem that transforms how we generate, organize, share, and discover valuable content.' (https://naget.com/) User-agent string links…</source>
+        <target>« Naget révolutionne la découverte de contenus grâce à un écosystème basé sur l'IA qui transforme la façon dont nous créons, organisons, partageons et découvrons des contenus de valeur. » (https://naget.com/) L'identifiant renvoie…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fe3730dd50aab8fad3344bb047059692">
+        <source>netEstate Imprint Crawler is an AI data scraper operated by netEstate.</source>
+        <target>netEstate Imprint Crawler est un outil de collecte de données pour l'IA, exploité par netEstate.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="678e34c09f9ad82d6b7db016d4a7952d">
+        <source>User-agent string doen't contain an URL and there multiple sites using the newsai brand.</source>
+        <target>L'identifiant ne contient pas d'URL et plusieurs sites utilisent la marque newsai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="5f77aee124da791a46ada90a6117529c">
+        <source>Crawls sites for APIs used by Hootsuite, Sprinklr, NetBase, and other companies.</source>
+        <target>Explore les sites pour des API utilisées par Hootsuite, Sprinklr, NetBase et d'autres entreprises.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6e8383afab3517ae6ff2d9363967d2a4">
+        <source>Legacy user agent initially used for Omgili search engine.</source>
+        <target>Ancien identifiant, utilisé à l'origine par le moteur de recherche Omgili.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="87be563a77691794a64fe2a9212215e0">
+        <source>PanguBot is a web crawler operated by the Chinese company Huawei.</source>
+        <target>PanguBot est un robot d'exploration exploité par l'entreprise chinoise Huawei.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0ded60861b3b084e7367cf7f4c9174d1">
+        <source>Compiles data on businesses and business professionals that is structured using AI and machine learning.</source>
+        <target>Compile des données sur les entreprises et les professionnels, structurées à l'aide de l'IA et de l'apprentissage automatique.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="732b1f57819d2c952902416253a6f93a">
+        <source>Querit-SearchBot is a web crawler operated by Querit that indexes web content for their search API service, which is designed to provide real-time search results for larg…</source>
+        <target>Querit-SearchBot est un robot d'exploration de Querit qui indexe le contenu web pour son service d'API de recherche, conçu pour fournir des résultats en temps réel aux gra…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="97fcf2a57313f8ab7e1cb2949c9ea62b">
+        <source>QueritBot is a web crawler operated by Querit, a company providing a search API for large language model integration.</source>
+        <target>QueritBot est un robot d'exploration de Querit, une entreprise qui propose une API de recherche à intégrer aux grands modèles de langage.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="018184fe89d16d01fe3ff94491829851">
+        <source>AI development and information analysis</source>
+        <target>Développement de l'IA et analyse d'informations</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="71c2c4926d0164afe205a65195fac74c">
+        <source>"AI and machine learning applications often need large amounts of quality data, and web data extraction is a fast, efficient way to build structured data sets."</source>
+        <target>« Les applications d'IA et d'apprentissage automatique ont souvent besoin de grandes quantités de données de qualité, et l'extraction de données web est un moyen rapide et efficace de constituer des jeux de données structurés. »</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0d7e6937df3eddc40d03c972e717f5ea">
+        <source>ShapBot is a web crawler by Parallel that collects and structures web content to power its search, extraction, and deep research APIs, providing AI agents with high-accur…</source>
+        <target>ShapBot est un robot d'exploration de Parallel qui collecte et structure le contenu web pour ses API de recherche, d'extraction et de recherche approfondie, fournissant aux agents IA des données très préc…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f7a971dabdd72a940f0bb0ab4df98fc9">
+        <source>AI product training.</source>
+        <target>Entraînement de produits d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4f096873ae1504c80bfaa7d0678e6d31">
+        <source>TavilyBot is a web crawler by Tavily that indexes and extracts content from billions of pages, providing real-time search, extraction, and research data to ground AI agen…</source>
+        <target>TavilyBot est un robot d'exploration de Tavily qui indexe et extrait le contenu de milliards de pages, fournissant en temps réel des données de recherche, d'extraction et d'analyse pour ancrer les agents I…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a2c51e7e45ef61d48e11f3235e3beb2e">
+        <source>Terra Cotta is Ceramic's web crawler that indexes public content to power their web-scale search API for AI and LLMs.</source>
+        <target>Terra Cotta est le robot d'exploration de Ceramic qui indexe le contenu public pour son API de recherche à l'échelle du web, destinée à l'IA et aux LLM.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d59fcda39509418ff21047597cefbe97">
+        <source>TerraCotta is Ceramic's web crawler that indexes public content to power their web-scale search API for AI and LLMs.</source>
+        <target>TerraCotta est le robot d'exploration de Ceramic qui indexe le contenu public pour son API de recherche à l'échelle du web, destinée à l'IA et aux LLM.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a6b3da7cc2d648617dc695290e7e106a">
+        <source>Downloads data to train LLMS, as per Bytespider.</source>
+        <target>Télécharge des données pour entraîner des LLM, comme Bytespider.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f07225d6e2c5786feb669689b29dd245">
+        <source>Makes data available for training AI models.</source>
+        <target>Met des données à disposition pour l'entraînement de modèles d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="87b7b82312d152d2a38fdade7a714872">
+        <source>"Our goal with this crawler is to build business datasets and machine learning models to better understand the web."</source>
+        <target>« L'objectif de ce robot est de constituer des jeux de données d'entreprise et des modèles d'apprentissage automatique pour mieux comprendre le web. »</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="dc4be3f464bc02fbe599c3f1eace41fd">
+        <source>WARDBot is an AI data scraper operated by WEBSPARK.</source>
+        <target>WARDBot est un outil de collecte de données pour l'IA, exploité par WEBSPARK.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="97746e6f13df1068d62477c8de106e4c">
+        <source>Webzio-Extended is a web crawler used by Webz.io to maintain a repository of web crawl data that it sells to other companies, including those using it to train AI models.</source>
+        <target>Webzio-Extended est un robot d'exploration utilisé par Webz.io pour alimenter une base de données d'exploration du web qu'il vend à d'autres entreprises, y compris à celles qui s'en servent pour entraîner des modèles d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2825e249689399908ad618acdae59513">
+        <source>Retrieves data used for YandexGPT quick answers features.</source>
+        <target>Récupère des données pour les réponses rapides de YandexGPT.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b6d76a033e0b1d1f7f6d0e40b438810c">
+        <source>Retrieves data used for You.com web search engine and LLMs.</source>
+        <target>Récupère des données pour le moteur de recherche You.com et ses LLM.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cf2005f3299a658ecbbd375025e01fc5">
+        <source>Maps links between sites for the Ahrefs SEO tool.</source>
+        <target>Cartographie les liens entre les sites pour l'outil SEO Ahrefs.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f4f6826f4b4ed59ba776da1da3bdae32">
+        <source>Maps links and keywords for the Semrush SEO tool.</source>
+        <target>Cartographie les liens et les mots-clés pour l'outil SEO Semrush.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="918e3a169a1ee7a06421e14f6273a671">
+        <source>Maps links between sites for the Majestic index.</source>
+        <target>Cartographie les liens entre les sites pour l'index Majestic.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6300bc6eefda628a89b135331ae86368">
+        <source>Maps links between sites for the Moz index.</source>
+        <target>Cartographie les liens entre les sites pour l'index Moz.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="70c9f025ea242c70867488e7c1ca80d5">
+        <source>Data collected is used for the ContentShake AI tool reports.</source>
+        <target>Les données collectées alimentent les rapports de l'outil ContentShake AI.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="84049ca08e6747893e84dbc1fdad8595">
+        <source>Data collected is used for the SEO Writing Assistant tool to check if URL is accessible.</source>
+        <target>Les données collectées servent à l'outil SEO Writing Assistant pour vérifier si l'URL est accessible.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f588ad669c50e7b2bfbe1ba7ba334554">
+        <source>Checks every few minutes whether the shop is answering.</source>
+        <target>Vérifie toutes les quelques minutes que la boutique répond.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ade177de48620bc5f8d28ef835e3736e">
+        <source>Note that excluding FacebookExternalHit will block incorporating OpenGraph data when sharing in social media, including rich links in Apple's Messages app.</source>
+        <target>Attention : bloquer FacebookExternalHit empêche l'utilisation des données OpenGraph lors des partages sur les réseaux sociaux, y compris les aperçus de liens enrichis dans l'application Messages d'Apple.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e1f49c136a5e66dc8896db48bb2ac777">
+        <source>Supports Google's Firebase AI products.</source>
+        <target>Prend en charge les produits d'IA de Google Firebase.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="40dd2c3e6756140d3cbe2c53186911b5">
+        <source>Operated by QuillBot as part of their suite of AI product offerings.</source>
+        <target>Exploité par QuillBot dans le cadre de sa gamme de produits d'IA.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8d5835c9cae69d6d3583ad4e9661e268">
+        <source>Collects data for analysis on AI usage and automation.</source>
+        <target>Collecte des données pour analyser l'usage de l'IA et l'automatisation.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4ec39c54adc853329a8b8f1230753765">
+        <source>wpbot is a used to support the functionality of the AI Chatbot for WordPress plugin.</source>
+        <target>wpbot sert au fonctionnement de l'extension AI Chatbot for WordPress.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <!-- Rejestr robotów: producenci wpisów wbudowanych (DefaultBots), w robots.html.twig i traffic.html.twig. Nazwy firm zostają bez zmian. -->
+      <trans-unit id="8b36e9207c24c76e6719268e49201d94">
+        <source>Google</source>
+        <target>Google</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="140864078aeca1c7c35b4beb33c53c34">
+        <source>Microsoft</source>
+        <target>Microsoft</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ab8415dd5798a360323ce06beaf30c35">
+        <source>DuckDuckGo</source>
+        <target>DuckDuckGo</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9f6290f4436e5a2351f12e03b6433c3c">
+        <source>Apple</source>
+        <target>Apple</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0523b13262b12c215d8009938f5c14f1">
+        <source>OpenAI</source>
+        <target>OpenAI</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e734cbff94b52dbdaa3f0a1e610da891">
+        <source>Perplexity</source>
+        <target>Perplexity</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f431db65cea024a5f19eab835afefee2">
+        <source>Anthropic</source>
+        <target>Anthropic</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b3b3a6ac74ecbd56bcdbefa4799fb9df">
+        <source>Amazon</source>
+        <target>Amazon</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2b92dd227c35d3fe64a5b4724be8e6fa">
+        <source>Ai2</source>
+        <target>Ai2</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ef94c96bebbaa7b21f47a7ba47800b7e">
+        <source>Lyrenth</source>
+        <target>Lyrenth</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f8d974e89c46691034f7d023a0eb916f">
+        <source>Direqt</source>
+        <target>Direqt</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a8fd8cd0b6d2cfda939a8ef257e60192">
+        <source>Atlassian</source>
+        <target>Atlassian</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="74cebb3680ec620602d66de6b5e17f42">
+        <source>BuddyBotLearning</source>
+        <target>BuddyBotLearning</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3f07179a07b2a7661e37a3fd0e652a07">
+        <source>Cloudflare</source>
+        <target>Cloudflare</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="efe95cdac531d989dc6c59c7f357ff96">
+        <source>Cohere</source>
+        <target>Cohere</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d181a4472194313a39076765e765308f">
+        <source>Devin AI</source>
+        <target>Devin AI</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9d6ec601ca6b9f9938affe06c9697c83">
+        <source>Exa</source>
+        <target>Exa</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="03a84f4b677efeff21bb3f725326a809">
+        <source>GeistHaus</source>
+        <target>GeistHaus</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="58cf99a353e2a4bc5d92fdf98ab90db5">
+        <source>Klaviyo</source>
+        <target>Klaviyo</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3e4a9a5f1b874c45407aba886d3b2a65">
+        <source>Butterfly Effect</source>
+        <target>Butterfly Effect</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b6755d218d5f4e1cef9cce9cc39aeda9">
+        <source>Meta</source>
+        <target>Meta</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="539134de8ffd78af38bb1627d8507ce9">
+        <source>Mistral</source>
+        <target>Mistral</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="eac079129ff6113df29219864380f455">
+        <source>Huawei</source>
+        <target>Huawei</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2daa7a06b592b0a9ac7c40ce90b9ce2d">
+        <source>phind</source>
+        <target>phind</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2cac666fc8f27560f6fab0a1917e3e81">
+        <source>Poggio</source>
+        <target>Poggio</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="1f748135cc067ff35c444d08283dfe47">
+        <source>Poseidon Research</source>
+        <target>Poseidon Research</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="71c9a8e40cea3d43a08f0436437ee819">
+        <source>Qualified</source>
+        <target>Qualified</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="aea1e492943ccbad7ee270ec1e064758">
+        <source>Reflection</source>
+        <target>Reflection</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f207e9bc96fa29736c45463446b0dec4">
+        <source>Twin</source>
+        <target>Twin</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4ff0e4db2a656028170cfdc612912f79">
+        <source>Common Crawl</source>
+        <target>Common Crawl</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c738df08e2d64d8066aeff48d2674e59">
+        <source>ByteDance</source>
+        <target>ByteDance</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e453867ebd6c3d8a3449db42467b667b">
+        <source>The Agent Times</source>
+        <target>The Agent Times</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6ae9d417a8c44e62f8b3ad7e9803e8a6">
+        <source>aiHit</source>
+        <target>aiHit</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="5f1d0630d2deaa9f541131a857240ac0">
+        <source>Andi</source>
+        <target>Andi</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="baab0f5b399ac45f0505ca2ce973523f">
+        <source>Awario</source>
+        <target>Awario</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fcca8f89f43617bde18df1895b3f37e4">
+        <source>ROIS</source>
+        <target>ROIS</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="295c71ab4c151f94c900f98f4dc0d77e">
+        <source>CragSoftware</source>
+        <target>CragSoftware</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cd3162d9ee6b3c020a4a11199905b1a9">
+        <source>Crawlspace</source>
+        <target>Crawlspace</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="34ae96f6e3e2bd244bc9509bdb66f323">
+        <source>Datenbank</source>
+        <target>Datenbank</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="264d9bb481d458fdda428e70a2bfe2dd">
+        <source>DeepSeek</source>
+        <target>DeepSeek</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ba607362ce88a3d6a868cc9e2c0424ec">
+        <source>Diffbot</source>
+        <target>Diffbot</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="05cbb21fa147dd9510deb223d0c7e8ab">
+        <source>Echobox</source>
+        <target>Echobox</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ddfb27dd6d8cf44217353b25a287b641">
+        <source>Meta/Facebook</source>
+        <target>Meta/Facebook</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f379ccf2ca98de8f96704c63040969fe">
+        <source>Factset</source>
+        <target>Factset</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="88183b946cc5f0e8c96b2e66e1c74a7e">
+        <source>Unknown</source>
+        <target>Inconnu</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a1f28550401e2d3e8d3852acae1b8766">
+        <source>NICT</source>
+        <target>NICT</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="47f463b811e9b86ad78faa32a864a3ae">
+        <source>ImageSift</source>
+        <target>ImageSift</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="27ccd1fcc64638c2bf8e4617c5e45a62">
+        <source>img2dataset</source>
+        <target>img2dataset</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a86fb4096eacde996388bd4cd741ba32">
+        <source>ISS-Corporate</source>
+        <target>ISS-Corporate</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c8fb699236179be24a128c7e71391ae6">
+        <source>Linguee</source>
+        <target>Linguee</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3508cda28d92272e54d61fa61df881e9">
+        <source>netEstate</source>
+        <target>netEstate</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="01aba8b1291454877cddc5f1ebdff564">
+        <source>Webz.io</source>
+        <target>Webz.io</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="95c080b8038fcbadec6e6e500c097f23">
+        <source>Panscient</source>
+        <target>Panscient</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="56661a456706d1a9353fb391864dba15">
+        <source>Querit</source>
+        <target>Querit</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ac6a93ed31eceb6949a80a8bed0f5b83">
+        <source>SB Intuitions</source>
+        <target>SB Intuitions</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e24fd3afae68afe65d79cecca2728d6b">
+        <source>Zyte</source>
+        <target>Zyte</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="98402eecfbcefc336954458a01752131">
+        <source>Parallel</source>
+        <target>Parallel</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="48ac5abc21f996c1c7d829708484b9ea">
+        <source>Sidetrade</source>
+        <target>Sidetrade</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3a9206507044a645e866276f3889efaf">
+        <source>Ceramic AI</source>
+        <target>Ceramic AI</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b28f72a13e2c6bbb1634143215a13467">
+        <source>Timpi</source>
+        <target>Timpi</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8e153c750c09391f5b8ddf660cad95a1">
+        <source>Velen Crawler</source>
+        <target>Velen Crawler</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ba99f42c0a77c40b3b9708a061b667a2">
+        <source>WEBSPARK</source>
+        <target>WEBSPARK</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0c0a230358d00f0fcf81c28d23bf6e8c">
+        <source>Yandex</source>
+        <target>Yandex</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cae8d14edd025e72c59dbab6f378c95a">
+        <source>You</source>
+        <target>You</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="693847a38f2785094cee22922544ddf9">
+        <source>Ahrefs</source>
+        <target>Ahrefs</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c835ab611a8e5f3da3afc600bf0374b6">
+        <source>Semrush</source>
+        <target>Semrush</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="62af70086b413374766987f8eef80f7f">
+        <source>Majestic</source>
+        <target>Majestic</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="17f0e54938226ef84e2e6399c4d171ad">
+        <source>Moz</source>
+        <target>Moz</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4f11706385133270df76b40aba53f33b">
+        <source>Uptime Robot</source>
+        <target>Uptime Robot</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cc0a540604ae61becc3211f1a5de5fae">
+        <source>Quillbot</source>
+        <target>Quillbot</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="7ea819a1a69ae538d902aaa448eef817">
+        <source>Thinkbot</source>
+        <target>Thinkbot</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f2f6a74eb1f439088a8bc66d39b1f80a">
+        <source>QuantumCloud</source>
+        <target>QuantumCloud</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <!-- Błędy pobierania spisu robotów (src/Registry/Catalogue.php) i testu robots.txt (src/Robots/RobotsTest.php) -->
+      <trans-unit id="b16ddb0b8e2809fcadad3681ba87dca0">
+        <source>The index does not carry a robot list in the expected format.</source>
+        <target>L'index ne contient pas de liste de robots au format attendu.</target>
+        <note>src/Registry/Catalogue.php</note>
+      </trans-unit>
+      <trans-unit id="487a4c566511d6c0d754b065d83df763">
+        <source>The cURL extension is not available on this server.</source>
+        <target>L'extension cURL n'est pas disponible sur ce serveur.</target>
+        <note>src/Registry/Catalogue.php</note>
+      </trans-unit>
+      <trans-unit id="60cd0b32792f1547450f2e75f8e21b8e">
+        <source>Could not reach the index.</source>
+        <target>Impossible de joindre l'index.</target>
+        <note>src/Registry/Catalogue.php</note>
+      </trans-unit>
+      <trans-unit id="096ba8a91e7d73819d1a077f234437a3">
+        <source>The index answered %code%.</source>
+        <target>L'index a répondu avec le code %code%.</target>
+        <note>src/Registry/Catalogue.php</note>
+      </trans-unit>
+      <trans-unit id="7e1fc626326783e81eef8b9d58710938">
+        <source>Could not fetch the file.</source>
+        <target>Impossible de récupérer le fichier.</target>
+        <note>src/Robots/RobotsTest.php</note>
+      </trans-unit>
+      <trans-unit id="ab0ba8518b415eb8c65d932fbebbcfac">
+        <source>The server answered %code%.</source>
+        <target>Le serveur a répondu avec le code %code%.</target>
+        <note>src/Robots/RobotsTest.php</note>
       </trans-unit>
     </body>
   </file>

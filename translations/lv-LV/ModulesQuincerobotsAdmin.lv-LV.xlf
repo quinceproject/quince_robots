@@ -1,0 +1,1847 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesQuincerobotsAdmin" source-language="en-US" target-language="lv-LV" datatype="plaintext">
+    <body>
+      <trans-unit id="29357b93f8d1fd84465cd1e0a0afcb31">
+        <source>%added% bots added, %updated% updated. Your decisions were left untouched.</source>
+        <target>Pievienoti boti: %added%, atjaunināti: %updated%. Jūsu lēmumi netika mainīti.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="2f57691bfcb7cb6044a3396b5deac01e">
+        <source>%count% addresses are being kept out right now.</source>
+        <target>Pašlaik bloķēto adrešu skaits: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c2c1ef13d87fe8142aac8323d1f5bb61">
+        <source>%count% blocked bots are refused at the door.</source>
+        <target>Bloķēto botu skaits, kas tiek noraidīti pie durvīm: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="ad0d861bd26a42853b2a61c742b41ef7">
+        <source>%count% bots are treated differently than you decided. Write robots.txt to line them up.</source>
+        <target>Botu skaits, pret kuriem izturas citādi, nekā nolēmāt: %count%. Ierakstiet robots.txt, lai tos saskaņotu.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="735de7f26f1834bdf0d4c2f82702fcbc">
+        <source>%count% days of counter history removed.</source>
+        <target>Dzēsta skaitītāja vēsture, dienu skaits: %count%.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="c31800847c89391f6fbe59633e67ef46">
+        <source>%count% decisions saved.</source>
+        <target>Saglabāto lēmumu skaits: %count%.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="28bf393828d0a4c4271dbbd5ba7bc70a">
+        <source>%count% entries are no longer on the source list. They keep working and keep your decision. The list simply stopped carrying them.</source>
+        <target>Ierakstu skaits, kas vairs nav avota sarakstā: %count%. Tie turpina darboties un saglabā Jūsu lēmumu. Saraksts tos vienkārši vairs neietver.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="63def935b9f1962eec4951db826125f7">
+        <source>%count% entries in the registry.</source>
+        <target>Ierakstu skaits reģistrā: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3916fb08d722ed368a02243db0c0f679">
+        <source>%count% rows are past the term.</source>
+        <target>Rindu skaits, kuru termiņš ir beidzies: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d845d1a840f19282a2a001e918b7ba48">
+        <source>%hits% visits over %days% days, last %when%</source>
+        <target>Apmeklējumi: %hits% %days% dienu laikā, pēdējais %when%</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="201944693d01e9e3ad7b007f3bf5962c">
+        <source>A blocked bot that respects robots.txt is not refused. The file already did the work, and refusing it would only add a way to get things wrong. Refusal applies to bots known to ignore the file, and only once reverse DNS confirms the bot is who it claims to be.</source>
+        <target>Bloķēts bots, kas ievēro robots.txt, netiek noraidīts. Fails jau ir paveicis darbu, un noraidīšana tikai pievienotu vēl vienu iespēju kļūdīties. Noraidīšana attiecas uz botiem, par kuriem zināms, ka tie ignorē failu, un tikai tad, kad reversais DNS apstiprina, ka bots ir tas, par ko uzdodas.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="8688f6c21947f10e0ada4f2028c4416e">
+        <source>A bot reads one User-agent group and ignores every other, including *. The group column says which one it lands in.</source>
+        <target>Bots lasa vienu User-agent grupu un ignorē visas pārējās, ieskaitot *. Grupas kolonna parāda, kurā no tām tas nonāk.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6d599c28e1ea4358f73017cb8e839171">
+        <source>A ceiling on requests from one address, for traffic that does not introduce itself.</source>
+        <target>Pieprasījumu skaita ierobežojums no vienas adreses trafikam, kas sevi neidentificē.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a26e8ea78368039f87f1821cea91bbb2">
+        <source>A person browsing quickly does 20 to 40. A shared office address does more.</source>
+        <target>Cilvēks, kas ātri pārlūko, veic 20 līdz 40. Kopīga biroja adrese veic vairāk.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c8fb2ba64270cafd069a31a1c996b77b">
+        <source>A visit adds one to a counter. The module keeps no record of individual requests and stores no IP addresses. Last 30 days.</source>
+        <target>Apmeklējums palielina skaitītāju par vienu. Modulis nesaglabā atsevišķus pieprasījumus un neglabā IP adreses. Pēdējās 30 dienas.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6f9aa6d5f94e5efb6d90513a3ac7f044">
+        <source>Add and allow</source>
+        <target>Pievienot un atļaut</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4bd1256edac16fb248a723a87da8ee47">
+        <source>Add and block</source>
+        <target>Pievienot un bloķēt</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="45f0fb72a0defdfdb01de4b5a5a6876b">
+        <source>Allow</source>
+        <target>Atļaut</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4f542182f01f109555ba8d48d90421f3">
+        <source>Allow all</source>
+        <target>Atļaut visus</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d1623427925713be7b4349aad360bc10">
+        <source>Answer engines</source>
+        <target>Atbilžu meklētājprogrammas</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="0b6aaa05f45e611ba8e82ecc1680fb47">
+        <source>Asking the bots politely. Most of them listen.</source>
+        <target>Botiem tiek pieklājīgi palūgts. Lielākā daļa no tiem klausa.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="902dbcc4f2b6fc4c2e28782041e8e5e9">
+        <source>Automata we do not know</source>
+        <target>Automāti, kurus nepazīstam</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="e1e4c8c9ccd9fc39c391da4bcd093fb2">
+        <source>Block</source>
+        <target>Bloķēt</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4944e895ae1532fea8c5b3b27eaf817f">
+        <source>Block all</source>
+        <target>Bloķēt visus</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4d364f8455d07deef2d3656c7fb03e83">
+        <source>Blocked bots</source>
+        <target>Bloķētie boti</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1448e86d90e0feb307c2894c24e87767">
+        <source>Bot</source>
+        <target>Bot</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bb86c94b54576307b19c52d87c89c794">
+        <source>Bot list</source>
+        <target>Botu saraksts</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bd994a0c93f871e172c3e06edf443722">
+        <source>Bots we know</source>
+        <target>Boti, kurus pazīstam</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3adbdb3ac060038aa0e6e6c138ef9873">
+        <source>Category</source>
+        <target>Kategorija</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="34fefa1a74dc7832bb20944cffd10242">
+        <source>Check for new bots</source>
+        <target>Pārbaudīt, vai ir jauni boti</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b166d041dfb3f201c7bf4ed18ae01b32">
+        <source>Check whether the shop is answering. Usually your own tools.</source>
+        <target>Pārbauda, vai veikals atbild. Parasti tie ir Jūsu pašu rīki.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="ee657b1be61d2bc1bcaf72348b2a8077">
+        <source>Clean up now</source>
+        <target>Iztīrīt tagad</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d413494ff408fd02a2875dcca1a56421">
+        <source>Collect the content to train models. They take and send nothing back.</source>
+        <target>Vāc saturu modeļu apmācībai. Tie ņem un neko nedod pretī.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="c41952c0d22c995a409b82d06452fae5">
+        <source>Count visits</source>
+        <target>Skaitīt apmeklējumus</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="84d006c7ab374135ab1039730ab870e3">
+        <source>Counting is switched off in the settings, so nothing new is being added here.</source>
+        <target>Skaitīšana iestatījumos ir izslēgta, tāpēc šeit nekas jauns netiek pievienots.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="0831ea9b175cba6ff7e469d390569ab0">
+        <source>Crawlers and AI agents read this shop. Decide which of them may, and the module writes it into robots.txt.</source>
+        <target>Šo veikalu lasa rāpuļprogrammas un AI aģenti. Izlemiet, kuri no tiem to drīkst darīt, un modulis to ierakstīs robots.txt.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c6740f2b5ea8c22c2d9150fdad279d1c">
+        <source>Days seen</source>
+        <target>Dienas ar apmeklējumiem</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5a2a5532124b0635b7746c017f2fe137">
+        <source>Decide which crawlers and AI agents may enter the shop, and see which of them actually come.</source>
+        <target>Izlemiet, kuras rāpuļprogrammas un AI aģenti drīkst ienākt veikalā, un skatiet, kuri no tiem patiešām ierodas.</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="5d30f54fc5f12894fd1afbf4d41c5969">
+        <source>Decision</source>
+        <target>Lēmums</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="61438c8d2463d6dd334a1d4b8e7b03ff">
+        <source>Enforcement</source>
+        <target>Izpilde</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="9f08dcae86662a716f3f25f9497191f7">
+        <source>Entries from the registry that actually came by. "Days seen" is how many separate days it showed up on: a bot that took 500 pages in one afternoon reads differently from one that looks in every day.</source>
+        <target>Reģistra ieraksti, kas patiešām ir ieradušies. “Dienas ar apmeklējumiem” ir to atsevišķo dienu skaits, kurās tas parādījās: bots, kas vienā pēcpusdienā paņēma 500 lapas, nozīmē ko citu nekā tas, kas ieskatās katru dienu.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="687985c4547a5eb97deaba95a6dcd28e">
+        <source>Every bot is treated the way you decided.</source>
+        <target>Pret katru botu izturas tā, kā nolēmāt.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6a0950f0d93e7746c13d14103d2ab68b">
+        <source>Everything the list does not place elsewhere.</source>
+        <target>Viss, ko saraksts neievieto citur.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="1f8f021840eb826632bb9cf34c857cf2">
+        <source>Fetching only ever refreshes descriptions and our recommendation. Your decisions, and the entries you added yourself, are never touched.</source>
+        <target>Ielāde vienmēr atjaunina tikai aprakstus un mūsu ieteikumu. Jūsu lēmumi un paša pievienotie ieraksti nekad netiek mainīti.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="42337a9bed60e8abe78f2b1c42b3d35b">
+        <source>File state</source>
+        <target>Faila stāvoklis</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b2bfcef5ea277024b90d93b869e75f62">
+        <source>Group it reads</source>
+        <target>Grupa, kuru tas lasa</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1b9624ed50920e9896b2a8bb78649f7b">
+        <source>Has not run yet. It runs once a day, when someone opens the back office.</source>
+        <target>Vēl nav izpildīts. Tas tiek izpildīts reizi dienā, kad kāds atver administrācijas paneli.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="44fd6389cefab81d281b501ecdbcc7f0">
+        <source>Housekeeping</source>
+        <target>Uzkopšana</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6ab27457e171dfc7c2b946a50bcdf93c">
+        <source>Keep for (months)</source>
+        <target>Glabāt (mēneši)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="93744aa27faeac15ec654b6e78d09144">
+        <source>Kept out for (minutes)</source>
+        <target>Bloķēt uz (minūtes)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2dd7a229b11a08ffc4d751444dcaa76a">
+        <source>Last checked %when%.</source>
+        <target>Pēdējoreiz pārbaudīts %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bb05b7f2f8b273e18914d0c1c772d872">
+        <source>Last run: %when%.</source>
+        <target>Pēdējā izpilde: %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="55d95901560108d4e26d394794dd5e14">
+        <source>Last seen</source>
+        <target>Pēdējoreiz redzēts</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="fd125342ef30c0afbc53988e9385ebb0">
+        <source>Last written</source>
+        <target>Pēdējais ieraksts</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="269a56d37678eb78ab7cebb50ebf15cb">
+        <source>Limit the rate</source>
+        <target>Ierobežot biežumu</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="008f5a267b1f0b5242452042a2139d18">
+        <source>Map links between sites. Useful if you use these tools yourself.</source>
+        <target>Kartē saites starp vietnēm. Noderīgi, ja pats izmantojat šos rīkus.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="a37a7a423e5ab13169b6f6e497bf0041">
+        <source>Model training</source>
+        <target>Modeļu apmācība</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="423e555c5ec3885f2bb5d9d2d6627f63">
+        <source>Monitoring</source>
+        <target>Monitoring</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="b25aaa877b408e2c005794ae3e2c1682">
+        <source>Name it</source>
+        <target>Nosaukt</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6e05007bf1baee452ac69505b536e259">
+        <source>Never checked. The module works from its built-in list until then.</source>
+        <target>Nekad nav pārbaudīts. Līdz tam modulis darbojas ar iebūvēto sarakstu.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="e9c3f3652477449a8646ec598036dfa2">
+        <source>No visits recorded yet. Bots find a shop within days, not hours.</source>
+        <target>Apmeklējumi vēl nav reģistrēti. Boti atrod veikalu dienu, nevis stundu laikā.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3ee6e4316a69d23b3cf95a741183bc02">
+        <source>Nothing changed.</source>
+        <target>Nekas nav mainījies.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="bb49ce23c13fdb9c7028069d5fd2eaf4">
+        <source>Nothing here. Every automaton that came by is in the registry.</source>
+        <target>Šeit nekā nav. Katrs automāts, kas ir ieradies, ir reģistrā.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d12b75abc1eac09c3c1b112f89d4a513">
+        <source>Nothing is being refused right now: every bot you blocked respects robots.txt, so the file is enough.</source>
+        <target>Pašlaik nekas netiek noraidīts: katrs Jūsu bloķētais bots ievēro robots.txt, tāpēc ar failu pietiek.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="364aa93807a4a2a639250d74fd293ba4">
+        <source>Nothing is blocked, so the module writes no block at all.</source>
+        <target>Nekas nav bloķēts, tāpēc modulis neieraksta nekādu bloku.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="602a5f96ea34590ab6fdaa6001f7a36c">
+        <source>One row per bot per day, one added per visit. No addresses are stored.</source>
+        <target>Viena rinda katram botam dienā, katrs apmeklējums pieskaita vienu. Adreses netiek glabātas.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5d74fc5ace2fd460749c0314a8c8c5ee">
+        <source>Only blocks. An allowed bot gets no group of its own on purpose. A group would cut it off from the rules the shop sets for everyone.</source>
+        <target>Tikai bloķējumi. Atļautam botam apzināti netiek veidota sava grupa. Grupa to atdalītu no noteikumiem, ko veikals nosaka visiem.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="ea54b6b43fc33424442bf216dcfbeb4f">
+        <source>Only entries you added yourself can be removed. The rest are allowed instead.</source>
+        <target>Noņemt var tikai paša pievienotos ierakstus. Pārējos tā vietā var atļaut.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="6311ae17c1ee52b36e68aaf4ad066387">
+        <source>Other</source>
+        <target>Cits</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="ac70412e939d72a9234cdebb1af5867b">
+        <source>Path</source>
+        <target>Ceļš</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="818673c151a25b280547e763807e0a28">
+        <source>PrestaShop rewrites this file whenever the shop address changes, and the module block does not survive that. Come back here if bots start showing up again.</source>
+        <target>PrestaShop pārraksta šo failu ikreiz, kad mainās veikala adrese, un moduļa bloks to nepārdzīvo. Atgriezieties šeit, ja boti atkal sāk parādīties.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3fd0181ddc77f8ae442646f3894da68d">
+        <source>Quince Robots</source>
+        <target>Quince Robots</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="d086983342e3c693a8c112ac7a1efc02">
+        <source>Quote the shop in answers and link back to it. Blocking them removes the shop from those answers.</source>
+        <target>Citē veikalu atbildēs un ievieto saiti uz to. To bloķēšana izslēdz veikalu no šīm atbildēm.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="cd726b963df4299638cb8d991772b31f">
+        <source>Recognise it by</source>
+        <target>Atpazīt pēc</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2d71e664f3454b1bd7a1f3aac7db7f33">
+        <source>Refuse blocked bots</source>
+        <target>Noraidīt bloķētos botus</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f48b206184b7442983452ea4c3e88a3a">
+        <source>Refused</source>
+        <target>Noraidīti</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="96df47430cc9d5605cdac0d8b0c65bdf">
+        <source>Refusing the request instead of asking. For bots that ignore the file.</source>
+        <target>Pieprasījuma noraidīšana, nevis lūgšana. Botiem, kas ignorē failu.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1063e38cb53d94d386f21227fcd84717">
+        <source>Remove</source>
+        <target>Dzēst</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="875c50d5de3d7f59798b979eb46b53b9">
+        <source>Request rate</source>
+        <target>Pieprasījumu biežums</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5fc7a81a0b466ea6ffc7810b1465f71d">
+        <source>Requests per minute</source>
+        <target>Pieprasījumi minūtē</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="809b4f1b9e5d9e5c5774c525862a60d1">
+        <source>Robots &amp; AI</source>
+        <target>Roboti un AI</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="a3ab185b1168ed94ad2365b4e9620d68">
+        <source>Robots and AI</source>
+        <target>Roboti un AI</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="71febf8b65f9145a1fbe08ab72364839">
+        <source>SEO settings</source>
+        <target>SEO iestatījumi</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5251e8053db54a3fdb5c38bb620dfefa">
+        <source>SEO tools</source>
+        <target>SEO rīki</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Saglabāt</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="500388989fa4527692828bce66c4ce97">
+        <source>Save decisions</source>
+        <target>Saglabāt lēmumus</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c11f8c1ad1eb515cd4fbbd3a1ec200e3">
+        <source>Search engines</source>
+        <target>Meklētājprogrammas</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
+        <source>Settings saved.</source>
+        <target>Iestatījumi saglabāti.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="81759e2d6fc1fe9af6e147d4c5f9f4d6">
+        <source>Steered by the shop SEO settings, not here. Listed so you know they are accounted for.</source>
+        <target>Tos pārvalda veikala SEO iestatījumi, nevis šī lapa. Uzskaitīti, lai zinātu, ka tie ir ņemti vērā.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="a4bd22694f02609ae78505e60180e7d0">
+        <source>That category could not be saved.</source>
+        <target>Šo kategoriju neizdevās saglabāt.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="eb15f519bf9a22866a6ea1d1b2e6d7f5">
+        <source>That decision could not be saved.</source>
+        <target>Šo lēmumu neizdevās saglabāt.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="d1858cf55535ca5be40a3b1648d22439">
+        <source>That entry could not be added. The token needs 3 to 128 characters: letters, digits, spaces and . _ - /</source>
+        <target>Šo ierakstu neizdevās pievienot. Marķierim jābūt no 3 līdz 128 rakstzīmēm: burti, cipari, atstarpes un . _ - /</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="de24fd21b3a4ed7589503384852cb335">
+        <source>The Quince index has not been published yet. The module works from its built-in list until then.</source>
+        <target>Quince indekss vēl nav publicēts. Līdz tam modulis darbojas ar iebūvēto sarakstu.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="4d3235f50298837a2e55316cd1c12124">
+        <source>The counter carries no IP addresses, so no law sets this term. Older rows simply stop answering any question.</source>
+        <target>Skaitītājs nesatur IP adreses, tāpēc šo termiņu nenosaka neviens likums. Vecākas rindas vienkārši vairs neatbild ne uz vienu jautājumu.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2326e77fbe0e39214b9fac54a45b91c3">
+        <source>The decision is saved, but robots.txt still holds the previous rules. Write the file to apply it.</source>
+        <target>Lēmums ir saglabāts, taču robots.txt joprojām satur iepriekšējos noteikumus. Ierakstiet failu, lai to piemērotu.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="1e02c4ddf4dd89fa5b48538eb348fafe">
+        <source>The file as served</source>
+        <target>Fails tā, kā to izsniedz serveris</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="88dbbcacef116da4965ad1ee92b7d8bd">
+        <source>The file could not be read</source>
+        <target>Failu neizdevās nolasīt</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="dc9deb167ddc8ddec48889f2849480aa">
+        <source>The file does not carry the rules at all.</source>
+        <target>Failā noteikumu nav vispār.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="aa5f6ef1cb74c3d5cedf6efea632bce2">
+        <source>The file holds an older version of the rules.</source>
+        <target>Failā ir vecāka noteikumu versija.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="44c570c7fddd12f7faa02639e34b9fc7">
+        <source>The file is fetched over HTTP, the way a bot would read it. Not from disk. A server rule or a redirect can stand between the two.</source>
+        <target>Fails tiek ielādēts pa HTTP, tā, kā to nolasītu bots. Nevis no diska. Starp abiem var stāties servera noteikums vai pāradresācija.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a4a189b7261bda8bdc088424c2725920">
+        <source>The file lets it in</source>
+        <target>Fails to ielaiž</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4f0e969bbd0ee75da3baf8fd6c80c5bc">
+        <source>The file matches the decisions you made.</source>
+        <target>Fails atbilst Jūsu pieņemtajiem lēmumiem.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="6c37a10934bd2de8ba395f99921b15a2">
+        <source>The list could not be fetched: %reason%</source>
+        <target>Sarakstu neizdevās ielādēt: %reason%</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="6c94f7fa72883946d6d32b60ff9d740a">
+        <source>The registry is empty. Reinstall the module to seed it.</source>
+        <target>Reģistrs ir tukšs. Pārinstalējiet moduli, lai to aizpildītu.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="ce4c0b6b7eb794ac0fe759646a6b3b54">
+        <source>The rules live in robots.txt. PrestaShop owns that file, so the module writes only its own block into it.</source>
+        <target>Noteikumi atrodas robots.txt. Šis fails pieder PrestaShop, tāpēc modulis tajā ieraksta tikai savu bloku.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="26d91d0524fdc1dee950a6ade261b5df">
+        <source>There is no robots.txt in the shop root yet.</source>
+        <target>Veikala saknes direktorijā vēl nav robots.txt.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="0a58b6e2123fdaa68e30205a09d23de4">
+        <source>These settings apply to the whole installation. robots.txt sits in the shop root and there is one of it, so a per-shop choice here would promise something the file cannot deliver.</source>
+        <target>Šie iestatījumi attiecas uz visu instalāciju. robots.txt atrodas veikala saknes direktorijā, un tas ir tikai viens, tāpēc katram veikalam atsevišķa izvēle šeit solītu kaut ko, ko fails nevar izpildīt.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="83bfc00fb5f947eb8026b04c6530de15">
+        <source>This fragment becomes the entry's fingerprint. From the moment you save it, any request whose header carries it counts as this bot. Leave the name without the version number, or the entry stops working when the vendor changes it.</source>
+        <target>Šis fragments kļūst par ieraksta pirkstu nospiedumu. No saglabāšanas brīža jebkurš pieprasījums, kura galvenē tas ir, tiek uzskatīts par šo botu. Norādiet nosaukumu bez versijas numura, citādi ieraksts pārstās darboties, kad ražotājs to mainīs.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5f700dd494bd7763c7e6391327ff137a">
+        <source>This one counts everybody, customers included. The traffic it guards against does not identify itself. A threshold set too low turns real customers away, and you hear about it from them, not from here. Leave it off unless you have a reason.</source>
+        <target>Šis skaita visus, arī klientus. Trafiks, pret kuru tas aizsargā, sevi neidentificē. Pārāk zemi iestatīts slieksnis atraida īstus klientus, un par to uzzināsiet no viņiem, nevis šeit. Atstājiet izslēgtu, ja Jums nav iemesla.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="2f3651c032fa2771c5fd433f916ed7d8">
+        <source>Traffic that announces itself as a machine but matches no entry. Add the ones you recognise.</source>
+        <target>Trafiks, kas sevi piesaka kā mašīnu, bet neatbilst nevienam ierakstam. Pievienojiet tos, kurus atpazīstat.</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c3395bcfc661c37fcebdb286f6e0326e">
+        <source>Uninstall the module? Its rules stay in robots.txt until PrestaShop generates the file again (Shop Parameters &gt; Traffic &amp; SEO). After that every bot is allowed again.</source>
+        <target>Atinstalēt moduli? Tā noteikumi paliek robots.txt, līdz PrestaShop atkal izveidos failu (Veikala parametri &gt; Datplūsma un SEO). Pēc tam visi boti atkal tiek atļauti.</target>
+        <note>quince_robots.php</note>
+      </trans-unit>
+      <trans-unit id="b4f9c9c0c8ac8a99e931ef9eef8872f8">
+        <source>Until the file answers, no rule in it reaches any bot. Whatever the decisions screen says.</source>
+        <target>Kamēr fails neatbild, neviens tā noteikums nesasniedz nevienu botu. Neatkarīgi no tā, ko saka lēmumu ekrāns.</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="21d4be09479a2aac7d953f01386f49bb">
+        <source>Visit counter</source>
+        <target>Apmeklējumu skaitītājs</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d7e637a6e9ff116de2fa89551240a94d">
+        <source>Visits</source>
+        <target>Apmeklējumi</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a7768ba460bf1c0b9fc5b5f6917b84a5">
+        <source>What each bot sees</source>
+        <target>Ko redz katrs bots</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="352f77ada89217d584f62d93bd062f49">
+        <source>What the module writes</source>
+        <target>Ko ieraksta modulis</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="0c54f80910fb344fb8ec43be4ce6bcea">
+        <source>When this is off, the module stops adding its block the next time the file is generated, and every bot is allowed again. The decisions you made stay saved.</source>
+        <target>Kad tas ir izslēgts, modulis pārstāj pievienot savu bloku nākamajā faila izveidošanas reizē, un visi boti atkal tiek atļauti. Jūsu pieņemtie lēmumi paliek saglabāti.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="9870938b285b8adde5622ad7c38b6126">
+        <source>Where the entries come from. We do not maintain the list ourselves.</source>
+        <target>No kurienes nāk ieraksti. Mēs paši sarakstu neuzturam.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b9fb1a7e01f4952e35d2a8cb5fa5db35">
+        <source>Whether the file on disk matches the decisions you made.</source>
+        <target>Vai fails diskā atbilst Jūsu pieņemtajiem lēmumiem.</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f26fd06e97d23284f70f61f21401829d">
+        <source>Without this the counter resets every minute and an address refused at second 59 is back at second 61.</source>
+        <target>Bez tā skaitītājs tiek atiestatīts katru minūti, un adrese, kas noraidīta 59. sekundē, 61. sekundē ir atpakaļ.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a1915263415d561ab5f8c7a7fcaa60af">
+        <source>Writable</source>
+        <target>Rakstāms</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="18dc5dbd3ef7dc94ced40899ebaefd89">
+        <source>Write it now</source>
+        <target>Ierakstīt tagad</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4abd5c867a651bc3538e042be65436d8">
+        <source>Write robots.txt</source>
+        <target>Ierakstīt robots.txt</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="8d9f5fd9ba8cd17c186bd7f0e4e09b8b">
+        <source>Write the block</source>
+        <target>Ierakstīt bloku</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="eba33c18efdd132ddd4895441412075b">
+        <source>You decided</source>
+        <target>Jūs nolēmāt</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b2aa57670705c55d4d77f6b4cfaea252">
+        <source>added by you</source>
+        <target>pievienojāt Jūs</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="22ee71e9dcc9ca12fc313c6e1ce3f806">
+        <source>allowed</source>
+        <target>atļauts</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b49a09fc4b63670ee9a64c46ce2a9f25">
+        <source>back to %what%</source>
+        <target>atpakaļ uz: %what%</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="61326117ed4a9ddf3f754e71e119e5b3">
+        <source>blocked</source>
+        <target>bloķēts</target>
+        <note>views/templates/admin/traffic.html.twig</note>
+      </trans-unit>
+      <trans-unit id="057519d7450a841a0d11c5341dfab78e">
+        <source>ignores robots.txt</source>
+        <target>ignorē robots.txt</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="8759c654b1660cf615ff74c3f15f5ded">
+        <source>managed by SEO settings</source>
+        <target>pārvalda SEO iestatījumi</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="7fa3b767c460b54a2be4d49030b349c7">
+        <source>no</source>
+        <target>nē</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="e921ba084091eff2e94b29841ac9bd35">
+        <source>no group. Nothing forbidden</source>
+        <target>nav grupas. Nekas nav aizliegts</target>
+        <note>views/templates/admin/test.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c2a43ad51c7f9eba3682d55fc0bf9a36">
+        <source>off the source list since %when%</source>
+        <target>nav avota sarakstā kopš %when%</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="aa2646a667ee1cd83235786dccef4a26">
+        <source>robots.txt</source>
+        <target>robots.txt</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="fd1125a64b04ac9ae095c8a01d77127e">
+        <source>robots.txt could not be written. Check the file permissions in the shop root.</source>
+        <target>robots.txt neizdevās ierakstīt. Pārbaudiet faila atļaujas veikala saknes direktorijā.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="837d568b560a83ca5c4fd01afeda53bb">
+        <source>robots.txt does not carry the rules yet.</source>
+        <target>robots.txt vēl nesatur noteikumus.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3496d1f8e2fcbeb1cc4dcbf72f96d8d0">
+        <source>robots.txt still holds the previous rules.</source>
+        <target>robots.txt joprojām satur iepriekšējos noteikumus.</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b57e6ad658b9dd4002a885e29d3588d6">
+        <source>robots.txt was written.</source>
+        <target>robots.txt ir ierakstīts.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="5801a53f48789a4010a0208fafce0c9f">
+        <source>vendor docs</source>
+        <target>ražotāja dokumentācija</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="a6105c0a611b41b08f1209506350279e">
+        <source>yes</source>
+        <target>jā</target>
+        <note>views/templates/admin/file.html.twig</note>
+      </trans-unit>
+      <trans-unit id="7412cdb2fc7a2cf96dcd58e56648d738">
+        <source>your choice</source>
+        <target>Jūsu izvēle</target>
+        <note>views/templates/admin/robots.html.twig</note>
+      </trans-unit>
+      <trans-unit id="853e0b6934a0808c20231177c795df2d">
+        <source>Invalid security token, please try again.</source>
+        <target>Nederīgs drošības marķieris, lūdzu, mēģiniet vēlreiz.</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="f4f70727dc34561dfde1a3c529b6205c">
+        <source>Settings</source>
+        <target>Iestatījumi</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <!-- Zakładki modułu na pasku zakładek (RobotsController, quinceTabs) -->
+      <trans-unit id="000fecfcd9ed8119c3841ca87d49d291">
+        <source>Robots</source>
+        <target>Roboti</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="e7935ae6c516d89405ec532359d2d75a">
+        <source>Traffic</source>
+        <target>Datplūsma</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <trans-unit id="0cbc6611f5540bd0809a388dc95a615b">
+        <source>Test</source>
+        <target>Test</target>
+        <note>src/Controller/Admin/RobotsController.php</note>
+      </trans-unit>
+      <!-- Rejestr robotów: opisy wpisów wbudowanych (src/Registry/DefaultBots.php), tłumaczone przy wyświetlaniu w robots.html.twig -->
+      <trans-unit id="0b30126c9e0b86d32486b8575878e9be">
+        <source>Indexes pages for Google Search.</source>
+        <target>Indeksē lapas Google meklētājam.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d683fd5a87812fec1c135daaadc93efc">
+        <source>Indexes pages for Bing.</source>
+        <target>Indeksē lapas Bing meklētājam.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="1ed3a928ff523e960569f524fa2b66e0">
+        <source>Indexes pages for DuckDuckGo.</source>
+        <target>Indeksē lapas DuckDuckGo meklētājam.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="02ca7a9027ae5ca45e7bff5931525c36">
+        <source>Indexes pages for Siri and Spotlight suggestions.</source>
+        <target>Indeksē lapas Siri un Spotlight ieteikumiem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e8a5871c64dce00c4316d37bcf9cb6bb">
+        <source>Builds the search index behind ChatGPT answers, which link back to the source.</source>
+        <target>Veido meklēšanas indeksu, ko izmanto ChatGPT atbildes ar saiti uz avotu.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="dedd2d62bae48f794d5e7999b735c24b">
+        <source>Fetches a page because a person asked ChatGPT about it right now.</source>
+        <target>Ielādē lapu, jo kāds tieši tagad par to jautāja ChatGPT.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c08bcfbcf83e2057a115971800a5d183">
+        <source>Indexes pages for Perplexity answers, with a link to the source.</source>
+        <target>Indeksē lapas Perplexity atbildēm ar saiti uz avotu.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e69ad67c517dec14a3eb7c1dd035f755">
+        <source>Fetches a page because a person asked Claude about it right now.</source>
+        <target>Ielādē lapu, jo kāds tieši tagad par to jautāja Claude.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="13066a7810bc5b0b93e1d475bd0be56c">
+        <source>Builds the search index behind Claude answers.</source>
+        <target>Veido meklēšanas indeksu, ko izmanto Claude atbildes.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9db4c2fddee008bbf4f5d305c1171517">
+        <source>Collects pages that Alexa quotes when answering questions.</source>
+        <target>Vāc lapas, kuras Alexa citē, atbildot uz jautājumiem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="1bfadb9b34ad13b8e25871f9f901965f">
+        <source>AddSearchBot is a web crawler that indexes website content for AddSearch's AI-powered site search solution, collecting data to provide fast and accurate search results.</source>
+        <target>AddSearchBot ir rāpuļprogramma, kas indeksē vietņu saturu AddSearch mākslīgā intelekta vietnes meklēšanas risinājumam. Tā vāc datus, lai meklēšanas rezultāti būtu ātri un precīzi.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="941b6574647efb1719b54f3d96f4c822">
+        <source>Ai2Bot-DeepResearchEval is operated by Ai2, a non-profit AI research institute.</source>
+        <target>Ai2Bot-DeepResearchEval pārvalda Ai2, bezpeļņas AI pētniecības institūts.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6d8a2e2b259b783747d7c12dd15dc464">
+        <source>Builds an index of public pages and serves them to AI agents as extracted, readable text with attribution and a link back to the source.</source>
+        <target>Veido publisku lapu indeksu un nodod tās AI aģentiem kā izgūtu, lasāmu tekstu ar autorības norādi un saiti uz avotu.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fdc814d201fb707ad6facee9140a5938">
+        <source>Amazon Kendra is a highly accurate intelligent search service that enables your users to search unstructured data using natural language.</source>
+        <target>Amazon Kendra ir ļoti precīzs viedās meklēšanas pakalpojums, kas ļauj lietotājiem meklēt nestrukturētos datos dabiskā valodā.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d4b4dbe7f07c9a395fa7f542cdae6bed">
+        <source>amazon-QBusiness is an Amazon Q Business web crawler that fetches and indexes web content for Amazon Q Business applications.</source>
+        <target>amazon-QBusiness ir Amazon Q Business rāpuļprogramma, kas ielādē un indeksē vietņu saturu Amazon Q Business lietotnēm.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c6979f7902aa4ea51ca0a8992856b4a6">
+        <source>AmazonBuyForMe is an Amazon bot that crawls websites as part of the Amazon Buy For Me service.</source>
+        <target>AmazonBuyForMe ir Amazon bots, kas pārlūko vietnes pakalpojuma Amazon Buy For Me ietvaros.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a3af18f0bae30a513f5a2039e6b66072">
+        <source>Amzn-User is an AI assistant operated by Amazon, used for fetching web content to answer user queries through Alexa and other Amazon AI services.</source>
+        <target>Amzn-User ir Amazon AI asistents, kas ielādē vietņu saturu, lai atbildētu uz lietotāju jautājumiem caur Alexa un citiem Amazon AI pakalpojumiem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f1bc90c1d36d6420a0ac17610b176790">
+        <source>Anomura is Direqt's search crawler, it discovers and indexes pages their customers websites.</source>
+        <target>Anomura ir uzņēmuma Direqt meklēšanas rāpuļprogramma. Tā atrod un indeksē tā klientu vietņu lapas.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3d9dcdac5b8e5b8eb446d48a1352c7e1">
+        <source>atlassian-bot is a web crawler used to index website content for its AI search, assistants and agents available in its Rovo GenAI product.</source>
+        <target>atlassian-bot ir rāpuļprogramma, kas indeksē vietņu saturu AI meklēšanai, asistentiem un aģentiem produktā Rovo GenAI.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="7bcb085175ce22e9b76864ebc750af38">
+        <source>bigsur.ai is a web crawler operated by Big Sur AI that fetches website content to enable AI-powered web agents, sales assistants, and content marketing solutions for busi…</source>
+        <target>bigsur.ai ir uzņēmuma Big Sur AI rāpuļprogramma, kas ielādē vietņu saturu AI tīmekļa aģentiem, pārdošanas asistentiem un satura mārketinga risinājumiem uzņēm…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="05a91083660b193a4f475126002729ea">
+        <source>BuddyBot is a voice-controlled AI learning companion targeted at childhooded STEM education.</source>
+        <target>BuddyBot ir ar balsi vadāms AI mācību palīgs, kas paredzēts bērnu STEM izglītībai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9ee6749559e5105ac8a9fd5d62853e9a">
+        <source>ChatGPT Agent is an AI agent created by OpenAI that can use a web browser.</source>
+        <target>ChatGPT Agent ir OpenAI izveidots AI aģents, kas prot lietot tīmekļa pārlūku.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4f2a65a36651c55508332aa303bbe102">
+        <source>Claude Code is an AI coding agent by Anthropic that can build, debug, and ship code directly from the terminal, handling tasks like codebase onboarding, multi-file edits,…</source>
+        <target>Claude Code ir Anthropic AI programmēšanas aģents, kas raksta, atkļūdo un izvieto kodu tieši no termināļa, veicot tādus uzdevumus kā iepazīšanās ar koda bāzi, izmaiņas vairākos failos,…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="bf426b476f85754ea7ed80cc9d41ff65">
+        <source>Claude-Web is an AI-related agent operated by Anthropic.</source>
+        <target>Claude-Web ir ar AI saistīts aģents, ko pārvalda Anthropic.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="159155f489b3c3eb0cb0a1ab226f25c4">
+        <source>AutoRAG is an all-in-one AI search solution.</source>
+        <target>AutoRAG ir pilnīgs AI meklēšanas risinājums.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d37a607bc0d28054473811b8af5842b5">
+        <source>Retrieves data based on user prompts.</source>
+        <target>Ielādē datus pēc lietotāju uzvednēm.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6fbf876bbfe2fd206c3ec613a8d8a5a0">
+        <source>Cursor is an AI coding agent that helps write, edit, and understand code.</source>
+        <target>Cursor ir AI programmēšanas aģents, kas palīdz rakstīt, labot un saprast kodu.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="669d42ced27e081c6c28ff14c6012af0">
+        <source>Devin is a software engineering AI assistant that can browse websites and perform web-based tasks, functioning as a collaborative AI teammate for engineering teams.</source>
+        <target>Devin ir programmatūras izstrādes AI asistents, kas pārlūko vietnes un veic uzdevumus tīmeklī, darbojoties kā izstrādātāju komandas AI kolēģis.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9cbf446d8a2cbba377b9861be02e57f0">
+        <source>DuckAssistBot is a web crawler that scans websites to collect content for DuckDuckGo's AI-assisted answers feature, which generates brief responses to search queries usin…</source>
+        <target>DuckAssistBot ir rāpuļprogramma, kas pārlūko vietnes un vāc saturu DuckDuckGo AI atbilžu funkcijai, kas veido īsas atbildes uz meklēšanas vaicājumiem, izm…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="89044642885ed812d880a0d827fd4530">
+        <source>ExaSearchBot is a web crawler operated by Exa that discovers and indexes public web pages so their content can be found, retrieved, and cited through Exa.</source>
+        <target>ExaSearchBot ir uzņēmuma Exa rāpuļprogramma, kas atrod un indeksē publiskas tīmekļa lapas, lai to saturu varētu atrast, iegūt un citēt caur Exa.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="daa3e463f5d18eacc87839b75e8ada05">
+        <source>GeistHaus-PageFetcher is a web crawler operated by GeistHaus, a company developing AI systems for therapy and psychological assessment.</source>
+        <target>GeistHaus-PageFetcher ir uzņēmuma GeistHaus rāpuļprogramma; uzņēmums izstrādā AI sistēmas terapijai un psiholoģiskajai izvērtēšanai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a97877ea26d5a0fae7ab288b1d14f6fc">
+        <source>Gemini-Deep-Research is the agent responsible for collecting and scanning resources used in Google Gemini's Deep Research feature, which acts as a personal research assis…</source>
+        <target>Gemini-Deep-Research ir aģents, kas vāc un pārlūko avotus Google Gemini funkcijai Deep Research, kas darbojas kā personīgs pētniecības asis…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="851dc5da9544b66890f801ab50cd9f22">
+        <source>Google-Agent is used by agents hosted on Google infrastructure to navigate the web and perform actions upon user request.</source>
+        <target>Google-Agent izmanto aģenti, kas darbojas Google infrastruktūrā, lai pārvietotos tīmeklī un veiktu darbības pēc lietotāja pieprasījuma.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="21b2757ac7c4ba0e5f2ad5bd68017c3a">
+        <source>Gemini CLI is an AI coding agent by Google that can query and edit large codebases, generate apps from images or PDFs, and automate complex workflows directly from the te…</source>
+        <target>Gemini CLI ir Google AI programmēšanas aģents, kas pārmeklē un rediģē lielas koda bāzes, veido lietotnes no attēliem vai PDF failiem un automatizē sarežģītas darba plūsmas tieši no ter…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3e3625b8c38d52b0b5523b6e1438de1c">
+        <source>Google-NotebookLM is an AI-powered research and note-taking assistant that helps users synthesize information from uploaded sources like documents, transcripts, or web co…</source>
+        <target>Google-NotebookLM ir AI asistents pētniecībai un piezīmēm, kas palīdz apkopot informāciju no augšupielādētiem avotiem, piemēram, dokumentiem, transkripcijām vai tīmekļa sat…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cf74182eeb33e159815cb799b7c2f5ef">
+        <source>GoogleAgent-Mariner is an AI agent created by Google that can use a web browser.</source>
+        <target>GoogleAgent-Mariner ir Google izveidots AI aģents, kas prot lietot tīmekļa pārlūku.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="784bb7685c92752a27f5569a04918b22">
+        <source>GoogleAgent-URLContext is a web fetcher operated by Google that retrieves web content on behalf of Gemini API users.</source>
+        <target>GoogleAgent-URLContext ir Google rīks, kas ielādē tīmekļa saturu Gemini API lietotāju vārdā.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d9cd88d5798ebf29e17c8f6f3b1ca2ef">
+        <source>kagi-fetcher is an AI Assistant operated by Kagi that fetches web content to answer user queries through Kagi AI, their suite of AI-powered tools including Assistant, Res…</source>
+        <target>kagi-fetcher ir uzņēmuma Kagi AI asistents, kas ielādē tīmekļa saturu, lai atbildētu uz lietotāju jautājumiem Kagi AI — AI rīku komplektā, kurā ietilpst Assistant, Res…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d5886c56f2dff0cd23f93de524b736ad">
+        <source>Kimi-User is a web crawler operated by Moonshot AI that fetches web content on behalf of users interacting with Kimi.</source>
+        <target>Kimi-User ir uzņēmuma Moonshot AI rāpuļprogramma, kas ielādē tīmekļa saturu to lietotāju vārdā, kuri sarunājas ar Kimi.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a550500251d8808cbed4ff33263a5123">
+        <source>KlaviyoAIBot is Klaviyo's web crawler that fetches publicly available pages from domains explicitly connected to user accounts to power the Kai Customer Agent feature.</source>
+        <target>KlaviyoAIBot ir uzņēmuma Klaviyo rāpuļprogramma, kas ielādē publiski pieejamas lapas no domēniem, kas tieši piesaistīti lietotāju kontiem, funkcijas Kai Customer Agent darbībai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a419b3a4ae9f52b816e1f5425d84344a">
+        <source>LinerBot is the web crawler used by Liner AI assistant to gather information from academic sources and websites to provide accurate answers with line-by-line source citat…</source>
+        <target>LinerBot ir AI asistenta Liner rāpuļprogramma, kas vāc informāciju no akadēmiskiem avotiem un vietnēm, lai sniegtu precīzas atbildes ar avotu citātiem rindu pa rin…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cd2e113f596a87a60122c6ed1b48fae6">
+        <source>Manus-User is a browser-enabled AI agent operated by Butterfly Effect, a company based in China.</source>
+        <target>Manus-User ir AI aģents ar piekļuvi pārlūkam, ko pārvalda Ķīnā bāzētais uzņēmums Butterfly Effect.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9a9861d9494115184edc8c3cbdedfe19">
+        <source>meta-externalfetcher is used by Meta to perform user-initiated fetches of individual links from AI assistant product functions.</source>
+        <target>meta-externalfetcher izmanto Meta, lai pēc lietotāju pieprasījuma ielādētu atsevišķas saites AI asistenta funkcijām.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6a473df1d9515fdfd549babf8fcac4af">
+        <source>As per their documentation, "The Meta-WebIndexer crawler navigates the web to improve Meta AI search result quality for users.</source>
+        <target>Saskaņā ar dokumentāciju: „Rāpuļprogramma Meta-WebIndexer pārlūko tīmekli, lai uzlabotu Meta AI meklēšanas rezultātu kvalitāti lietotājiem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="281fba96459ba3d680543280559d02b9">
+        <source>MistralAI-User is Mistral's AI assistant bot that performs web browsing and data gathering tasks for users in Le Chat, including opening web pages and retrieving informat…</source>
+        <target>MistralAI-User ir uzņēmuma Mistral AI asistenta bots, kas pārlūko tīmekli un vāc datus Le Chat lietotājiem, tostarp atver tīmekļa lapas un iegūst informāc…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="41d418443330461037d5762e0f445ce2">
+        <source>NotebookLM is an AI-powered research and note-taking assistant that helps users synthesize information from their own uploaded sources, such as documents, transcripts, or web content.</source>
+        <target>NotebookLM ir AI asistents pētniecībai un piezīmēm, kas palīdz apkopot informāciju no lietotāja paša augšupielādētiem avotiem, piemēram, dokumentiem, transkripcijām vai tīmekļa satura.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="aee52e91936ee4b2f1d886c17b18ac50">
+        <source>Nova Act is an AI agent created by Amazon that can use a web browser.</source>
+        <target>Nova Act ir Amazon izveidots AI aģents, kas prot lietot tīmekļa pārlūku.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ef7125351070fc55781c0574a83d0ba0">
+        <source>OpenCode is an open-source AI coding agent that helps developers write code from the terminal, IDE, or desktop, supporting multiple LLM providers and local models.</source>
+        <target>OpenCode ir atvērtā koda AI programmēšanas aģents, kas palīdz izstrādātājiem rakstīt kodu terminālī, IDE vai darbvirsmas lietotnē un atbalsta vairākus LLM nodrošinātājus un lokālos modeļus.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9655a00cde2465870185562cafe4e29c">
+        <source>Operator is an AI agent created by OpenAI that can use a web browser.</source>
+        <target>Operator ir OpenAI izveidots AI aģents, kas prot lietot tīmekļa pārlūku.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="550cb3c8d66ed00422bfa9276712287e">
+        <source>Perplexity-User supports user actions within Perplexity.</source>
+        <target>Perplexity-User atbalsta lietotāju darbības Perplexity.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6fc073a0db0920520f40d276dbb96998">
+        <source>Operated by Huawei to provide search and AI assistant services.</source>
+        <target>Pārvalda Huawei, lai nodrošinātu meklēšanas un AI asistenta pakalpojumus.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="73f9bed82c5dddc240f1b6d4446b29ad">
+        <source>Phind is an AI-powered answer engine designed for developers, offering technical answers and code examples.</source>
+        <target>Phind ir izstrādātājiem paredzēts AI atbilžu dzinējs, kas sniedz tehniskas atbildes un koda piemērus.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2fa5794115e905e2f2d53180145e5ede">
+        <source>Poggio-Citations is a web crawler operated by Poggio, a company that provides AI sales enablement tools for creating tailored narratives, business cases, and account plan…</source>
+        <target>Poggio-Citations ir uzņēmuma Poggio rāpuļprogramma; uzņēmums piedāvā AI rīkus pārdošanas atbalstam: pielāgotu stāstu, biznesa pamatojumu un klientu kontu plān…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3cab2c977661909cd738de2c4ed9727e">
+        <source>Lab focused on scaling the interpretability research necessary to make better AI systems possible.</source>
+        <target>Laboratorija, kas paplašina interpretējamības pētījumus, kuri nepieciešami labāku AI sistēmu izveidei.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cb847894986b9134e0cda82bfe67b6c5">
+        <source>QualifiedBot is Qualified's web crawler that analyzes customer websites to provide contextual information for their AI-powered chatbots and conversational marketing platf…</source>
+        <target>QualifiedBot ir uzņēmuma Qualified rāpuļprogramma, kas analizē klientu vietnes, lai sniegtu kontekstu to AI tērzēšanas robotiem un sarunvalodas mārketinga platf…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8be951d2b2afd286b7abddb3992aae6d">
+        <source>An undocumented crawler whose user agent links to Reflection, a company that builds AI models.</source>
+        <target>Nedokumentēta rāpuļprogramma, kuras lietotāja aģents ved uz Reflection — uzņēmumu, kas veido AI modeļus.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="27a7b658022d069f3c18b810f6c2bea4">
+        <source>Shap-User accesses web content on behalf of users of Parallel Web Systems products.</source>
+        <target>Shap-User piekļūst tīmekļa saturam Parallel Web Systems produktu lietotāju vārdā.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d41843d583069cb69abd2fa9540acb26">
+        <source>TongyiBot is a web crawler operated by Alibaba that fetches web content for the Tongyi Qianwen assistant and related Qwen-generated answers.</source>
+        <target>TongyiBot ir Alibaba rāpuļprogramma, kas ielādē tīmekļa saturu asistentam Tongyi Qianwen un saistītajām Qwen ģenerētajām atbildēm.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2019947d8e71483dcd6230d083d8fb63">
+        <source>TwinAgent is operated by Twin, a platform that creates automated workers to perform tasks by integrating with APIs and controlling web applications through browser automa…</source>
+        <target>TwinAgent pārvalda Twin — platforma, kas veido automatizētus darbiniekus, kuri veic uzdevumus, integrējoties ar API un vadot tīmekļa lietotnes ar pārlūka automatiz…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e7d906c768325596b8c918cbbd8a1907">
+        <source>UseAI is a web crawler associated with Use AI, a platform that provides an AI workspace where users can chat with AI models, research the web, and perform various tasks.</source>
+        <target>UseAI ir rāpuļprogramma, kas saistīta ar Use AI — platformu ar AI darbvietu, kurā lietotāji var sarunāties ar AI modeļiem, pētīt tīmekli un veikt dažādus uzdevumus.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="28a6f4a9a3c3dd13f452dabe0e3696d2">
+        <source>YiyanBot is a web crawler operated by Baidu that fetches web content for the yiyan.baidu.com assistant and related ERNIE-generated answers.</source>
+        <target>YiyanBot ir Baidu rāpuļprogramma, kas ielādē tīmekļa saturu asistentam yiyan.baidu.com un saistītajām ERNIE ģenerētajām atbildēm.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9d55bf7fe5c462a963c664de49e52a00">
+        <source>Collects pages to train OpenAI models.</source>
+        <target>Vāc lapas OpenAI modeļu apmācībai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b94e31c1fe70fc368e2476c63d1570d6">
+        <source>Collects pages to train Anthropic models.</source>
+        <target>Vāc lapas Anthropic modeļu apmācībai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3355c4c4101b7a3db723ada38a111cf0">
+        <source>Older name of the Anthropic collector; still seen in logs.</source>
+        <target>Anthropic rāpuļprogrammas vecākais nosaukums; joprojām redzams žurnālos.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a63d02401665038c95bcc87391b8594c">
+        <source>Decides whether pages feed Gemini training. Blocking it does not affect Search.</source>
+        <target>Nosaka, vai lapas tiek izmantotas Gemini apmācībai. Tā bloķēšana neietekmē meklēšanu.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="de77c6f6b1707fa0e410867d744e354a">
+        <source>Builds the public Common Crawl dataset, which many model builders use.</source>
+        <target>Veido publisko Common Crawl datu kopu, ko izmanto daudzi modeļu veidotāji.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9bf1fcd1c83cd5e7ee2000fff5aa10f0">
+        <source>Collects pages to train ByteDance models.</source>
+        <target>Vāc lapas ByteDance modeļu apmācībai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a365fa320811a1659e268a821a9f5d63">
+        <source>Collects pages to train Meta models.</source>
+        <target>Vāc lapas Meta modeļu apmācībai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="94a09dedb5e5cb5914089dc4a03067f8">
+        <source>Decides whether pages feed Apple model training. Blocking it does not affect Siri.</source>
+        <target>Nosaka, vai lapas tiek izmantotas Apple modeļu apmācībai. Tā bloķēšana neietekmē Siri.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="bc1bc2060d656133d220b3a82237b46c">
+        <source>Scrapes data for AI news aggregation and republishing.</source>
+        <target>Iegūst datus AI ziņu apkopošanai un atkārtotai publicēšanai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e1918292a1a505890eee79cabbd4b26d">
+        <source>Explores 'certain domains' to find web content.</source>
+        <target>Pārlūko „noteiktus domēnus”, lai atrastu tīmekļa saturu.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8c240fad3e99060b361b8dc5a88ae856">
+        <source>Scrapes data for AI systems.</source>
+        <target>Iegūst datus AI sistēmām.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8db1c620b991c334908fe7918120cd01">
+        <source>Scrapes website and provides AI summary.</source>
+        <target>Iegūst vietnes saturu un sniedz AI kopsavilkumu.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2e3a835b925e34b5c605a7181af11d1d">
+        <source>ApifyBot is a web scraping and data extraction crawler by Apify that collects website content for use in AI, LLMs, RAG, and automation workflows.</source>
+        <target>ApifyBot ir uzņēmuma Apify tīmekļa datu iegūšanas rāpuļprogramma, kas vāc vietņu saturu izmantošanai AI, LLM, RAG un automatizācijas darba plūsmās.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="997c6a1952503748843162368aeab718">
+        <source>ApifyWebsiteContentCrawler is a web crawler by Apify that extracts and downloads full website content for use in AI, data analysis, and automation workflows.</source>
+        <target>ApifyWebsiteContentCrawler ir uzņēmuma Apify rāpuļprogramma, kas izgūst un lejupielādē pilnu vietņu saturu izmantošanai AI, datu analīzē un automatizācijas darba plūsmās.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="dfc8520c6c056220038751a5f62e0368">
+        <source>Awario is an AI data scraper operated by Awario.</source>
+        <target>Awario ir uzņēmuma Awario AI datu iegūšanas rīks.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="40449eb32c36330d225f7b537d06da5d">
+        <source>Connects to and crawls URLs that have been selected for use in a user's AWS bedrock application.</source>
+        <target>Pieslēdzas un pārlūko URL adreses, kas izvēlētas lietotāja AWS Bedrock lietotnei.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f3427dd0e3d4096d45dff487c6fc5370">
+        <source>Bravebot is a web crawler by Brave that indexes pages for Brave Search, providing search data and AI-optimized context to power chatbots, agents, and RAG pipelines.</source>
+        <target>Bravebot ir uzņēmuma Brave rāpuļprogramma, kas indeksē lapas Brave Search meklētājam un sniedz meklēšanas datus un AI optimizētu kontekstu tērzēšanas robotiem, aģentiem un RAG konveijeriem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="32a638f79eac7c279cc1a7517c4eb2a0">
+        <source>Brightbot is a web data collection crawler by Bright Data that extracts and structures public website content at scale, providing AI-ready data for model training, RAG pi…</source>
+        <target>Brightbot ir uzņēmuma Bright Data tīmekļa datu vākšanas rāpuļprogramma, kas lielā apjomā izgūst un strukturē publisku vietņu saturu, sniedzot AI gatavus datus modeļu apmācībai, RAG konv…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="df72b172914ba8f6b343661835c98f6a">
+        <source>CloudVertexBot is a Google-operated crawler available to site owners to request targeted crawls of their own sites for AI training purposes on the Vertex AI platform.</source>
+        <target>CloudVertexBot ir Google rāpuļprogramma, ko vietņu īpašnieki var pieprasīt mērķtiecīgai savu vietņu pārlūkošanai AI apmācības nolūkos Vertex AI platformā.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a335841899e90e69cc92410d895fbcf5">
+        <source>cohere-training-data-crawler is a web crawler operated by Cohere to download training data for its LLMs (Large Language Models) that power its enterprise AI products.</source>
+        <target>cohere-training-data-crawler ir uzņēmuma Cohere rāpuļprogramma, kas lejupielādē apmācības datus tā lielajiem valodas modeļiem (LLM), uz kuriem balstās tā AI produkti uzņēmumiem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="befd8977dce622a31aa2be75cd795ac2">
+        <source>Scrapes data for AI training in Japanese language.</source>
+        <target>Iegūst datus AI apmācībai japāņu valodā.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="badb5123a68ca855c1d72d26479b0176">
+        <source>CragCrawler is a web scraping bot operated by CragSoftware, a Brazil-based software company specializing in data engineering and AI web scraping services.</source>
+        <target>CragCrawler ir Brazīlijā bāzēta programmatūras uzņēmuma CragSoftware bots; uzņēmums specializējas datu inženierijā un tīmekļa datu iegūšanā AI vajadzībām.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="604dd0bf5069dbb56aa817d0b97d12b0">
+        <source>Crawlspace is a web crawler platform that fetches and extracts website content for AI agents, RAG applications, and structured data workflows.</source>
+        <target>Crawlspace ir rāpuļprogrammu platforma, kas ielādē un izgūst vietņu saturu AI aģentiem, RAG lietotnēm un strukturētu datu darba plūsmām.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b8148b0878ce98cafcf93e2f6f0b14f3">
+        <source>Datenbank Crawler is an AI data scraper operated by Datenbank.</source>
+        <target>Datenbank Crawler ir uzņēmuma Datenbank AI datu iegūšanas rīks.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="36832f11be389ee9b78fba775b3e0436">
+        <source>DeepSeekBot is a web crawler used by DeepSeek to train its language models and improve its AI products.</source>
+        <target>DeepSeekBot ir rāpuļprogramma, ko DeepSeek izmanto savu valodas modeļu apmācībai un AI produktu uzlabošanai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="11ae9d4c5fa1526ffe41272dee21108a">
+        <source>Diffbot is a web crawler that extracts and structures website content using AI-powered visual understanding, providing knowledge graph data for applications like market i…</source>
+        <target>Diffbot ir rāpuļprogramma, kas izgūst un strukturē vietņu saturu, izmantojot AI vizuālo izpratni, un sniedz zināšanu grafa datus tādām lietotnēm kā tirgus i…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="1b4e93794cd12f9199d8d8215344439a">
+        <source>Echobot Bot is an AI data scraper operated by Echobox.</source>
+        <target>Echobot Bot ir uzņēmuma Echobox AI datu iegūšanas rīks.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="88a314ef584e5ed2cafd1fb7d41ba3a1">
+        <source>Supports company's AI-powered social and email management products.</source>
+        <target>Atbalsta uzņēmuma AI balstītos sociālo tīklu un e-pasta pārvaldības produktus.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f0744452cd0741057cf051535122f75c">
+        <source>ExaBot is a web crawler that indexes web content to power Exa's AI search engine and semantic search APIs for AI applications.</source>
+        <target>ExaBot ir rāpuļprogramma, kas indeksē tīmekļa saturu Exa AI meklētājam un semantiskās meklēšanas API AI lietotnēm.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b9be8a9c822148a398675381bd08fce4">
+        <source>Officially used for training Meta "speech recognition technology," unknown if used to train Meta AI specifically.</source>
+        <target>Oficiāli tiek izmantota Meta „runas atpazīšanas tehnoloģiju” apmācībai; nav zināms, vai tā tiek izmantota arī tieši Meta AI apmācībai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fc49cfb624ef652517bc1e0f473d390b">
+        <source>Scrapes data for AI training.</source>
+        <target>Iegūst datus AI apmācībai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0378a2e027e46da8375237f3aff2300f">
+        <source>FirecrawlAgent is a web crawler operated by Firecrawl that extracts web content and converts it into structured data for use in LLM and AI applications.</source>
+        <target>FirecrawlAgent ir uzņēmuma Firecrawl rāpuļprogramma, kas izgūst tīmekļa saturu un pārvērš to strukturētos datos LLM un AI lietotnēm.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6cac55a5eb120c62de01e0535207a1c4">
+        <source>We are using the data from the crawler to build datasets for machine learning experiments.</source>
+        <target>Šīs rāpuļprogrammas dati tiek izmantoti datu kopu veidošanai mašīnmācīšanās eksperimentiem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="7d3d1afa88fa5f61343925a72933c6d6">
+        <source>Google-CloudVertexBot crawls sites on the site owners' request when building Vertex AI Agents.</source>
+        <target>Google-CloudVertexBot pārlūko vietnes pēc to īpašnieku pieprasījuma, kad tie veido Vertex AI aģentus.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9e840924ef359978a285b091675e72f3">
+        <source>"Used by various product teams for fetching publicly accessible content from sites.</source>
+        <target>„Izmanto dažādas produktu komandas, lai ielādētu publiski pieejamu saturu no vietnēm.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="eac5229d06d566c77bf66418f8f96411">
+        <source>Henkbot crawls the web on behalf of Valyu, an AI search infrastructure provider that indexes content for use in AI-powered retrieval pipelines.</source>
+        <target>Henkbot pārlūko tīmekli uzņēmuma Valyu vārdā; Valyu ir AI meklēšanas infrastruktūras nodrošinātājs, kas indeksē saturu AI balstītiem izguves konveijeriem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a0890232998d9006dd3a6d5d98d8be8d">
+        <source>Use the collected data for artificial intelligence technologies; provide data to third parties, including commercial companies; those companies can use the data for their own business.</source>
+        <target>Savāktie dati tiek izmantoti mākslīgā intelekta tehnoloģijām un nodoti trešajām personām, tostarp komercuzņēmumiem, kas tos var izmantot savā darbībā.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="946e9369d7acb26af535e87d53417d70">
+        <source>Once images and text are downloaded from a webpage, ImageSift analyzes this data from the page and stores the information in an index.</source>
+        <target>Pēc attēlu un teksta lejupielādes no tīmekļa lapas ImageSift analizē šos datus un saglabā informāciju indeksā.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9d865a2ad2a6f4cff888be7ed9534531">
+        <source>Downloads large sets of images into datasets for LLM training or other purposes.</source>
+        <target>Lejupielādē lielus attēlu apjomus datu kopās LLM apmācībai vai citiem mērķiem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b3f57233e0bd13fdd2c9470f6ba84407">
+        <source>Used to train machine learning based models to quantify cyber risk.</source>
+        <target>Tiek izmantota mašīnmācīšanās modeļu apmācībai kiberriska novērtēšanai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9e38561546ad45330ed86e29bbb1648d">
+        <source>Kangaroo Bot is used by the company Kangaroo LLM to download data to train AI models tailored to Australian language and culture.</source>
+        <target>Kangaroo Bot izmanto uzņēmums Kangaroo LLM, lai lejupielādētu datus AI modeļu apmācībai, kas pielāgoti Austrālijas valodai un kultūrai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4978dd39116d4617a6211c92784b83a3">
+        <source>LAIONDownloader is a bot by LAION, a non-profit organization that provides datasets, tools and models to liberate machine learning research.</source>
+        <target>LAIONDownloader ir bezpeļņas organizācijas LAION bots; organizācija nodrošina datu kopas, rīkus un modeļus, lai atbrīvotu mašīnmācīšanās pētniecību.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="48ad58b14439d3a4fdc3d1323e0ec1f9">
+        <source>Lightpanda is a custom-built headless browser designed for AI and automation.</source>
+        <target>Lightpanda ir speciāli izveidots bezgalvas pārlūks, kas paredzēts AI un automatizācijai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fa24204d70fb807a865974f18fd9eeef">
+        <source>Linguee Bot is a web crawler used by Linguee to gather training data for its AI powered translation service.</source>
+        <target>Linguee Bot ir rāpuļprogramma, ar ko Linguee vāc apmācības datus savam AI balstītajam tulkošanas pakalpojumam.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f6092ced2374fab3d355d3ce90e15ebf">
+        <source>Mozilla-Tabstack is an AI agent operated by Mozilla that performs programmatic, AI-driven interactions with web content through Tabstack.</source>
+        <target>Mozilla-Tabstack ir Mozilla AI aģents, kas caur Tabstack programmatiski, ar AI palīdzību veic darbības ar tīmekļa saturu.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c1f73f8ea97b4ed2529471caa5127561">
+        <source>Operator and data use is unclear at this time.</source>
+        <target>Pašlaik nav skaidrs, kas to pārvalda un kam tiek izmantoti dati.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c80b17c807971a29e2054f5a3cadac31">
+        <source>'Naget revolutionizes content discovery through an AI-powered ecosystem that transforms how we generate, organize, share, and discover valuable content.' (https://naget.com/) User-agent string links…</source>
+        <target>„Naget maina satura atklāšanu ar AI balstītu ekosistēmu, kas pārveido to, kā mēs veidojam, kārtojam, kopīgojam un atklājam vērtīgu saturu.” (https://naget.com/) Lietotāja aģenta virkne ved…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fe3730dd50aab8fad3344bb047059692">
+        <source>netEstate Imprint Crawler is an AI data scraper operated by netEstate.</source>
+        <target>netEstate Imprint Crawler ir uzņēmuma netEstate AI datu iegūšanas rīks.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="678e34c09f9ad82d6b7db016d4a7952d">
+        <source>User-agent string doen't contain an URL and there multiple sites using the newsai brand.</source>
+        <target>Lietotāja aģenta virknē nav URL, un zīmolu newsai izmanto vairākas vietnes.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="5f77aee124da791a46ada90a6117529c">
+        <source>Crawls sites for APIs used by Hootsuite, Sprinklr, NetBase, and other companies.</source>
+        <target>Pārlūko vietnes API vajadzībām, ko izmanto Hootsuite, Sprinklr, NetBase un citi uzņēmumi.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6e8383afab3517ae6ff2d9363967d2a4">
+        <source>Legacy user agent initially used for Omgili search engine.</source>
+        <target>Novecojis lietotāja aģents, ko sākotnēji izmantoja meklētājs Omgili.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="87be563a77691794a64fe2a9212215e0">
+        <source>PanguBot is a web crawler operated by the Chinese company Huawei.</source>
+        <target>PanguBot ir Ķīnas uzņēmuma Huawei rāpuļprogramma.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0ded60861b3b084e7367cf7f4c9174d1">
+        <source>Compiles data on businesses and business professionals that is structured using AI and machine learning.</source>
+        <target>Apkopo datus par uzņēmumiem un to darbiniekiem, kas strukturēti ar AI un mašīnmācīšanās palīdzību.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="732b1f57819d2c952902416253a6f93a">
+        <source>Querit-SearchBot is a web crawler operated by Querit that indexes web content for their search API service, which is designed to provide real-time search results for larg…</source>
+        <target>Querit-SearchBot ir uzņēmuma Querit rāpuļprogramma, kas indeksē tīmekļa saturu tā meklēšanas API pakalpojumam, kas paredzēts reāllaika meklēšanas rezultātiem liel…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="97fcf2a57313f8ab7e1cb2949c9ea62b">
+        <source>QueritBot is a web crawler operated by Querit, a company providing a search API for large language model integration.</source>
+        <target>QueritBot ir uzņēmuma Querit rāpuļprogramma; uzņēmums nodrošina meklēšanas API integrācijai ar lielajiem valodas modeļiem.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="018184fe89d16d01fe3ff94491829851">
+        <source>AI development and information analysis</source>
+        <target>AI izstrāde un informācijas analīze</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="71c2c4926d0164afe205a65195fac74c">
+        <source>"AI and machine learning applications often need large amounts of quality data, and web data extraction is a fast, efficient way to build structured data sets."</source>
+        <target>„AI un mašīnmācīšanās lietotnēm bieži vajag daudz kvalitatīvu datu, un datu izgūšana no tīmekļa ir ātrs un efektīvs veids, kā veidot strukturētas datu kopas.”</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0d7e6937df3eddc40d03c972e717f5ea">
+        <source>ShapBot is a web crawler by Parallel that collects and structures web content to power its search, extraction, and deep research APIs, providing AI agents with high-accur…</source>
+        <target>ShapBot ir uzņēmuma Parallel rāpuļprogramma, kas vāc un strukturē tīmekļa saturu tā meklēšanas, izgūšanas un padziļinātas izpētes API, sniedzot AI aģentiem ļoti prec…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f7a971dabdd72a940f0bb0ab4df98fc9">
+        <source>AI product training.</source>
+        <target>AI produktu apmācība.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4f096873ae1504c80bfaa7d0678e6d31">
+        <source>TavilyBot is a web crawler by Tavily that indexes and extracts content from billions of pages, providing real-time search, extraction, and research data to ground AI agen…</source>
+        <target>TavilyBot ir uzņēmuma Tavily rāpuļprogramma, kas indeksē un izgūst saturu no miljardiem lapu, sniedzot reāllaika meklēšanas, izgūšanas un izpētes datus kā pamatu AI aģen…</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a2c51e7e45ef61d48e11f3235e3beb2e">
+        <source>Terra Cotta is Ceramic's web crawler that indexes public content to power their web-scale search API for AI and LLMs.</source>
+        <target>Terra Cotta ir uzņēmuma Ceramic rāpuļprogramma, kas indeksē publisku saturu tā visa tīmekļa mēroga meklēšanas API, kas paredzēts AI un LLM.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d59fcda39509418ff21047597cefbe97">
+        <source>TerraCotta is Ceramic's web crawler that indexes public content to power their web-scale search API for AI and LLMs.</source>
+        <target>TerraCotta ir uzņēmuma Ceramic rāpuļprogramma, kas indeksē publisku saturu tā visa tīmekļa mēroga meklēšanas API, kas paredzēts AI un LLM.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a6b3da7cc2d648617dc695290e7e106a">
+        <source>Downloads data to train LLMS, as per Bytespider.</source>
+        <target>Lejupielādē datus LLM apmācībai, līdzīgi kā Bytespider.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f07225d6e2c5786feb669689b29dd245">
+        <source>Makes data available for training AI models.</source>
+        <target>Padara datus pieejamus AI modeļu apmācībai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="87b7b82312d152d2a38fdade7a714872">
+        <source>"Our goal with this crawler is to build business datasets and machine learning models to better understand the web."</source>
+        <target>„Ar šo rāpuļprogrammu mūsu mērķis ir veidot biznesa datu kopas un mašīnmācīšanās modeļus, lai labāk izprastu tīmekli.”</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="dc4be3f464bc02fbe599c3f1eace41fd">
+        <source>WARDBot is an AI data scraper operated by WEBSPARK.</source>
+        <target>WARDBot ir uzņēmuma WEBSPARK AI datu iegūšanas rīks.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="97746e6f13df1068d62477c8de106e4c">
+        <source>Webzio-Extended is a web crawler used by Webz.io to maintain a repository of web crawl data that it sells to other companies, including those using it to train AI models.</source>
+        <target>Webzio-Extended ir rāpuļprogramma, ar ko Webz.io uztur tīmekļa pārlūkošanas datu krātuvi, ko tas pārdod citiem uzņēmumiem, tostarp tiem, kas ar to apmāca AI modeļus.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2825e249689399908ad618acdae59513">
+        <source>Retrieves data used for YandexGPT quick answers features.</source>
+        <target>Ielādē datus YandexGPT ātro atbilžu funkcijām.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b6d76a033e0b1d1f7f6d0e40b438810c">
+        <source>Retrieves data used for You.com web search engine and LLMs.</source>
+        <target>Ielādē datus meklētājam You.com un tā LLM.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cf2005f3299a658ecbbd375025e01fc5">
+        <source>Maps links between sites for the Ahrefs SEO tool.</source>
+        <target>Kartē saites starp vietnēm SEO rīkam Ahrefs.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f4f6826f4b4ed59ba776da1da3bdae32">
+        <source>Maps links and keywords for the Semrush SEO tool.</source>
+        <target>Kartē saites un atslēgvārdus SEO rīkam Semrush.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="918e3a169a1ee7a06421e14f6273a671">
+        <source>Maps links between sites for the Majestic index.</source>
+        <target>Kartē saites starp vietnēm Majestic indeksam.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6300bc6eefda628a89b135331ae86368">
+        <source>Maps links between sites for the Moz index.</source>
+        <target>Kartē saites starp vietnēm Moz indeksam.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="70c9f025ea242c70867488e7c1ca80d5">
+        <source>Data collected is used for the ContentShake AI tool reports.</source>
+        <target>Savāktie dati tiek izmantoti rīka ContentShake AI pārskatos.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="84049ca08e6747893e84dbc1fdad8595">
+        <source>Data collected is used for the SEO Writing Assistant tool to check if URL is accessible.</source>
+        <target>Savāktie dati tiek izmantoti rīkā SEO Writing Assistant, lai pārbaudītu, vai URL ir pieejams.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f588ad669c50e7b2bfbe1ba7ba334554">
+        <source>Checks every few minutes whether the shop is answering.</source>
+        <target>Ik pēc dažām minūtēm pārbauda, vai veikals atbild.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ade177de48620bc5f8d28ef835e3736e">
+        <source>Note that excluding FacebookExternalHit will block incorporating OpenGraph data when sharing in social media, including rich links in Apple's Messages app.</source>
+        <target>Ievērojiet: FacebookExternalHit bloķēšana neļaus izmantot OpenGraph datus, kopīgojot sociālajos tīklos, tostarp paplašinātās saites Apple lietotnē Ziņas.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e1f49c136a5e66dc8896db48bb2ac777">
+        <source>Supports Google's Firebase AI products.</source>
+        <target>Atbalsta Google Firebase AI produktus.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="40dd2c3e6756140d3cbe2c53186911b5">
+        <source>Operated by QuillBot as part of their suite of AI product offerings.</source>
+        <target>Pārvalda QuillBot kā daļu no sava AI produktu klāsta.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8d5835c9cae69d6d3583ad4e9661e268">
+        <source>Collects data for analysis on AI usage and automation.</source>
+        <target>Vāc datus AI lietojuma un automatizācijas analīzei.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4ec39c54adc853329a8b8f1230753765">
+        <source>wpbot is a used to support the functionality of the AI Chatbot for WordPress plugin.</source>
+        <target>wpbot tiek izmantots spraudņa AI Chatbot for WordPress darbības nodrošināšanai.</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <!-- Rejestr robotów: producenci wpisów wbudowanych (DefaultBots), w robots.html.twig i traffic.html.twig. Nazwy firm zostają bez zmian. -->
+      <trans-unit id="8b36e9207c24c76e6719268e49201d94">
+        <source>Google</source>
+        <target>Google</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="140864078aeca1c7c35b4beb33c53c34">
+        <source>Microsoft</source>
+        <target>Microsoft</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ab8415dd5798a360323ce06beaf30c35">
+        <source>DuckDuckGo</source>
+        <target>DuckDuckGo</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9f6290f4436e5a2351f12e03b6433c3c">
+        <source>Apple</source>
+        <target>Apple</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0523b13262b12c215d8009938f5c14f1">
+        <source>OpenAI</source>
+        <target>OpenAI</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e734cbff94b52dbdaa3f0a1e610da891">
+        <source>Perplexity</source>
+        <target>Perplexity</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f431db65cea024a5f19eab835afefee2">
+        <source>Anthropic</source>
+        <target>Anthropic</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b3b3a6ac74ecbd56bcdbefa4799fb9df">
+        <source>Amazon</source>
+        <target>Amazon</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2b92dd227c35d3fe64a5b4724be8e6fa">
+        <source>Ai2</source>
+        <target>Ai2</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ef94c96bebbaa7b21f47a7ba47800b7e">
+        <source>Lyrenth</source>
+        <target>Lyrenth</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f8d974e89c46691034f7d023a0eb916f">
+        <source>Direqt</source>
+        <target>Direqt</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a8fd8cd0b6d2cfda939a8ef257e60192">
+        <source>Atlassian</source>
+        <target>Atlassian</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="74cebb3680ec620602d66de6b5e17f42">
+        <source>BuddyBotLearning</source>
+        <target>BuddyBotLearning</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3f07179a07b2a7661e37a3fd0e652a07">
+        <source>Cloudflare</source>
+        <target>Cloudflare</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="efe95cdac531d989dc6c59c7f357ff96">
+        <source>Cohere</source>
+        <target>Cohere</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="d181a4472194313a39076765e765308f">
+        <source>Devin AI</source>
+        <target>Devin AI</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="9d6ec601ca6b9f9938affe06c9697c83">
+        <source>Exa</source>
+        <target>Exa</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="03a84f4b677efeff21bb3f725326a809">
+        <source>GeistHaus</source>
+        <target>GeistHaus</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="58cf99a353e2a4bc5d92fdf98ab90db5">
+        <source>Klaviyo</source>
+        <target>Klaviyo</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3e4a9a5f1b874c45407aba886d3b2a65">
+        <source>Butterfly Effect</source>
+        <target>Butterfly Effect</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b6755d218d5f4e1cef9cce9cc39aeda9">
+        <source>Meta</source>
+        <target>Meta</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="539134de8ffd78af38bb1627d8507ce9">
+        <source>Mistral</source>
+        <target>Mistral</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="eac079129ff6113df29219864380f455">
+        <source>Huawei</source>
+        <target>Huawei</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2daa7a06b592b0a9ac7c40ce90b9ce2d">
+        <source>phind</source>
+        <target>phind</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="2cac666fc8f27560f6fab0a1917e3e81">
+        <source>Poggio</source>
+        <target>Poggio</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="1f748135cc067ff35c444d08283dfe47">
+        <source>Poseidon Research</source>
+        <target>Poseidon Research</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="71c9a8e40cea3d43a08f0436437ee819">
+        <source>Qualified</source>
+        <target>Qualified</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="aea1e492943ccbad7ee270ec1e064758">
+        <source>Reflection</source>
+        <target>Reflection</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f207e9bc96fa29736c45463446b0dec4">
+        <source>Twin</source>
+        <target>Twin</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4ff0e4db2a656028170cfdc612912f79">
+        <source>Common Crawl</source>
+        <target>Common Crawl</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c738df08e2d64d8066aeff48d2674e59">
+        <source>ByteDance</source>
+        <target>ByteDance</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e453867ebd6c3d8a3449db42467b667b">
+        <source>The Agent Times</source>
+        <target>The Agent Times</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="6ae9d417a8c44e62f8b3ad7e9803e8a6">
+        <source>aiHit</source>
+        <target>aiHit</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="5f1d0630d2deaa9f541131a857240ac0">
+        <source>Andi</source>
+        <target>Andi</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="baab0f5b399ac45f0505ca2ce973523f">
+        <source>Awario</source>
+        <target>Awario</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="fcca8f89f43617bde18df1895b3f37e4">
+        <source>ROIS</source>
+        <target>ROIS</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="295c71ab4c151f94c900f98f4dc0d77e">
+        <source>CragSoftware</source>
+        <target>CragSoftware</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cd3162d9ee6b3c020a4a11199905b1a9">
+        <source>Crawlspace</source>
+        <target>Crawlspace</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="34ae96f6e3e2bd244bc9509bdb66f323">
+        <source>Datenbank</source>
+        <target>Datenbank</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="264d9bb481d458fdda428e70a2bfe2dd">
+        <source>DeepSeek</source>
+        <target>DeepSeek</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ba607362ce88a3d6a868cc9e2c0424ec">
+        <source>Diffbot</source>
+        <target>Diffbot</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="05cbb21fa147dd9510deb223d0c7e8ab">
+        <source>Echobox</source>
+        <target>Echobox</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ddfb27dd6d8cf44217353b25a287b641">
+        <source>Meta/Facebook</source>
+        <target>Meta/Facebook</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f379ccf2ca98de8f96704c63040969fe">
+        <source>Factset</source>
+        <target>Factset</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="88183b946cc5f0e8c96b2e66e1c74a7e">
+        <source>Unknown</source>
+        <target>Nezināms</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a1f28550401e2d3e8d3852acae1b8766">
+        <source>NICT</source>
+        <target>NICT</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="47f463b811e9b86ad78faa32a864a3ae">
+        <source>ImageSift</source>
+        <target>ImageSift</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="27ccd1fcc64638c2bf8e4617c5e45a62">
+        <source>img2dataset</source>
+        <target>img2dataset</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="a86fb4096eacde996388bd4cd741ba32">
+        <source>ISS-Corporate</source>
+        <target>ISS-Corporate</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c8fb699236179be24a128c7e71391ae6">
+        <source>Linguee</source>
+        <target>Linguee</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3508cda28d92272e54d61fa61df881e9">
+        <source>netEstate</source>
+        <target>netEstate</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="01aba8b1291454877cddc5f1ebdff564">
+        <source>Webz.io</source>
+        <target>Webz.io</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="95c080b8038fcbadec6e6e500c097f23">
+        <source>Panscient</source>
+        <target>Panscient</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="56661a456706d1a9353fb391864dba15">
+        <source>Querit</source>
+        <target>Querit</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ac6a93ed31eceb6949a80a8bed0f5b83">
+        <source>SB Intuitions</source>
+        <target>SB Intuitions</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="e24fd3afae68afe65d79cecca2728d6b">
+        <source>Zyte</source>
+        <target>Zyte</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="98402eecfbcefc336954458a01752131">
+        <source>Parallel</source>
+        <target>Parallel</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="48ac5abc21f996c1c7d829708484b9ea">
+        <source>Sidetrade</source>
+        <target>Sidetrade</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="3a9206507044a645e866276f3889efaf">
+        <source>Ceramic AI</source>
+        <target>Ceramic AI</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="b28f72a13e2c6bbb1634143215a13467">
+        <source>Timpi</source>
+        <target>Timpi</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="8e153c750c09391f5b8ddf660cad95a1">
+        <source>Velen Crawler</source>
+        <target>Velen Crawler</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="ba99f42c0a77c40b3b9708a061b667a2">
+        <source>WEBSPARK</source>
+        <target>WEBSPARK</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="0c0a230358d00f0fcf81c28d23bf6e8c">
+        <source>Yandex</source>
+        <target>Yandex</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cae8d14edd025e72c59dbab6f378c95a">
+        <source>You</source>
+        <target>You</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="693847a38f2785094cee22922544ddf9">
+        <source>Ahrefs</source>
+        <target>Ahrefs</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="c835ab611a8e5f3da3afc600bf0374b6">
+        <source>Semrush</source>
+        <target>Semrush</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="62af70086b413374766987f8eef80f7f">
+        <source>Majestic</source>
+        <target>Majestic</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="17f0e54938226ef84e2e6399c4d171ad">
+        <source>Moz</source>
+        <target>Moz</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="4f11706385133270df76b40aba53f33b">
+        <source>Uptime Robot</source>
+        <target>Uptime Robot</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="cc0a540604ae61becc3211f1a5de5fae">
+        <source>Quillbot</source>
+        <target>Quillbot</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="7ea819a1a69ae538d902aaa448eef817">
+        <source>Thinkbot</source>
+        <target>Thinkbot</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <trans-unit id="f2f6a74eb1f439088a8bc66d39b1f80a">
+        <source>QuantumCloud</source>
+        <target>QuantumCloud</target>
+        <note>src/Registry/DefaultBots.php</note>
+      </trans-unit>
+      <!-- Błędy pobierania spisu robotów (src/Registry/Catalogue.php) i testu robots.txt (src/Robots/RobotsTest.php) -->
+      <trans-unit id="b16ddb0b8e2809fcadad3681ba87dca0">
+        <source>The index does not carry a robot list in the expected format.</source>
+        <target>Rādītājā nav robotu saraksta gaidītajā formātā.</target>
+        <note>src/Registry/Catalogue.php</note>
+      </trans-unit>
+      <trans-unit id="487a4c566511d6c0d754b065d83df763">
+        <source>The cURL extension is not available on this server.</source>
+        <target>Šajā serverī nav pieejams paplašinājums cURL.</target>
+        <note>src/Registry/Catalogue.php</note>
+      </trans-unit>
+      <trans-unit id="60cd0b32792f1547450f2e75f8e21b8e">
+        <source>Could not reach the index.</source>
+        <target>Neizdevās sazināties ar rādītāju.</target>
+        <note>src/Registry/Catalogue.php</note>
+      </trans-unit>
+      <trans-unit id="096ba8a91e7d73819d1a077f234437a3">
+        <source>The index answered %code%.</source>
+        <target>Rādītājs atbildēja ar kodu %code%.</target>
+        <note>src/Registry/Catalogue.php</note>
+      </trans-unit>
+      <trans-unit id="7e1fc626326783e81eef8b9d58710938">
+        <source>Could not fetch the file.</source>
+        <target>Neizdevās iegūt failu.</target>
+        <note>src/Robots/RobotsTest.php</note>
+      </trans-unit>
+      <trans-unit id="ab0ba8518b415eb8c65d932fbebbcfac">
+        <source>The server answered %code%.</source>
+        <target>Serveris atbildēja ar kodu %code%.</target>
+        <note>src/Robots/RobotsTest.php</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
